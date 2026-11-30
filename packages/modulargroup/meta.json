@@ -1,19 +1,19 @@
 {
   "AbstractHTML": "This package provides a collection of algorithms for computing with   finite-index subgroups of (P)SL(2,Z).",
   "ArchiveFormats": ".tar.gz",
-  "ArchiveSHA256": "9e99ac167cf84554179df4be1fe8e634fd00089ebf78851dd4c39055c2ee42fd",
-  "ArchiveSize": 314616,
-  "ArchiveURL": "https://github.com/ag-weitze-schmithusen/ModularGroup/releases/download/v2.0.3/ModularGroup-2.0.3",
+  "ArchiveSHA256": "6b72c234a5371acf22225c65d14477cfbb1dc27465c9177064cd383b0b5f2936",
+  "ArchiveSize": 312431,
+  "ArchiveURL": "https://github.com/ag-weitze-schmithusen/ModularGroup/releases/download/v2.1.0/ModularGroup-2.1.0",
   "AutoDoc": {
     "entities": {
-      "RELEASEDATE": "17 June 2026",
+      "RELEASEDATE": "30 November 2026",
       "RELEASEYEAR": "2026",
-      "VERSION": "2.0.3"
+      "VERSION": "2.1.0"
     }
   },
   "AvailabilityTest": null,
-  "BannerString": "----------------------------------------------------------------\nLoading  ModularGroup 2.0.3\nby Sebastian Engelhardt (https://www.uni-saarland.de/lehrstuhl/weitze-schmithuesen.html)\n   Luca Leon Junk (https://www.uni-saarland.de/lehrstuhl/weber-moritz/team/luca-junk.html)\n   Hannah Wagmann (https://www.uni-saarland.de/lehrstuhl/weitze-schmithuesen/team/hannah-wagmann.html)\n   Gabriela Weitze-Schmithüsen (https://www.uni-saarland.de/lehrstuhl/weitze-schmithuesen/team/gabriela-weitze-schmithuesen.html)\nFor help, type: ?ModularGroup package \n----------------------------------------------------------------\n",
-  "Date": "2026-06-17",
+  "BannerString": "----------------------------------------------------------------\nLoading  ModularGroup 2.1.0\nby Sebastian Engelhardt (https://www.geometrie.tugraz.at/engelhardt)\n   Luca Leon Junk (https://www.uni-saarland.de/lehrstuhl/weber-moritz/team/luca-junk.html)\n   Hannah Wagmann (https://www.uni-saarland.de/lehrstuhl/weitze-schmithuesen/team/hannah-wagmann.html)\n   Gabriela Weitze-Schmithüsen (https://www.uni-saarland.de/lehrstuhl/weitze-schmithuesen/team/gabriela-weitze-schmithuesen.html)\nFor help, type: ?ModularGroup package \n----------------------------------------------------------------\n",
+  "Date": "2026-11-30",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": "4.12",
@@ -50,21 +50,21 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "8bb8e492346e3eff5bd79581cfe1853ce04cbe64372c85c5a25fd31e7956e954",
+  "PackageInfoSHA256": "878073dba94039447d861da6c2d1420d008c761251dac800f79607d2a6cf7ae6",
   "PackageInfoURL": "https://ag-weitze-schmithusen.github.io/ModularGroup/PackageInfo.g",
   "PackageName": "ModularGroup",
   "PackageWWWHome": "https://ag-weitze-schmithusen.github.io/ModularGroup",
   "Persons": [
     {
-      "Email": "seen00001@stud.uni-saarland.de",
+      "Email": "sebastian.engelhardt@tugraz.at",
       "FirstNames": "Sebastian",
-      "Institution": "Universität des Saarlandes",
+      "Institution": "Technische Universität Graz",
       "IsAuthor": true,
       "IsMaintainer": true,
       "LastName": "Engelhardt",
-      "Place": "Saarbrücken",
-      "PostalAddress": "AG Weitze-Schmithüsen\nFR 6.1 Mathematik\nUniversität des Saarlandes\nD-66041 Saarbrücken",
-      "WWWHome": "https://www.uni-saarland.de/lehrstuhl/weitze-schmithuesen.html"
+      "Place": "Graz",
+      "PostalAddress": "Institute of Geometry, TU Graz\nKopernikusgasse 24\n8010 Graz\nAustria \n",
+      "WWWHome": "https://www.geometrie.tugraz.at/engelhardt"
     },
     {
       "Email": "junk@math.uni-sb.de",
@@ -108,5 +108,5 @@
   "Subtitle": "Finite-index subgroups of (P)SL(2,Integers)",
   "SupportEmail": "weitze@math.uni-sb.de",
   "TestFile": "tst/testall.g",
-  "Version": "2.0.3"
+  "Version": "2.1.0"
 }
