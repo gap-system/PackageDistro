@@ -1,0 +1,22 @@
+{
+  "current": "master/2026/12/02_02-27-33",
+  "last": "master/2026/12/01_02-40-11",
+  "total": 174,
+  "failure": 3,
+  "success": 168,
+  "skipped": 3,
+  "failures_changed": [],
+  "failures_current": [
+    "autpgrp",
+    "semigroups",
+    "xmod"
+  ],
+  "new": 0,
+  "removed": 0,
+  "failure_changed": 0,
+  "success_changed": 0,
+  "skipped_changed": 0,
+  "failure_same": 3,
+  "success_same": 168,
+  "skipped_same": 3
+}
