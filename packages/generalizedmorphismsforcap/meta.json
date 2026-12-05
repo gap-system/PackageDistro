@@ -1,11 +1,11 @@
 {
   "AbstractHTML": "<span class=\"pkgname\">GeneralizedMorphismsForCAP</span> provides the category of generalized morphisms associated to an abelian category.",
   "ArchiveFormats": ".tar.gz .zip",
-  "ArchiveSHA256": "daf32032d2be1dbfe42b7d7851cc2e0f2d2db769b1c4bb6852649738d11eb150",
-  "ArchiveSize": 364186,
-  "ArchiveURL": "https://github.com/homalg-project/CAP_project/releases/download/GeneralizedMorphismsForCAP-2026.10-02/GeneralizedMorphismsForCAP-2026.10-02",
+  "ArchiveSHA256": "ce4ee4836b718ce95eb110279413adb2ab5bf4485c05dfa28230cac471041f3f",
+  "ArchiveSize": 363186,
+  "ArchiveURL": "https://github.com/homalg-project/CAP_project/releases/download/GeneralizedMorphismsForCAP-2026.12-01/GeneralizedMorphismsForCAP-2026.12-01",
   "AvailabilityTest": null,
-  "Date": "2026-10-27",
+  "Date": "2026-12-01",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">= 4.13.0",
@@ -39,7 +39,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "e0c1ed5762596f92f24b76bf0e03c094227de8cdc371605fc4d8e7017efda5c0",
+  "PackageInfoSHA256": "0c93a115c40ab17d9c19f9cbd7a51884a71da3a5b82cbdf9351a23e08e873fdc",
   "PackageInfoURL": "https://homalg-project.github.io/CAP_project/GeneralizedMorphismsForCAP/PackageInfo.g",
   "PackageName": "GeneralizedMorphismsForCAP",
   "PackageWWWHome": "https://homalg-project.github.io/pkg/GeneralizedMorphismsForCAP",
@@ -74,5 +74,5 @@
   },
   "Subtitle": "Implementations of generalized morphisms for the CAP project",
   "TestFile": "tst/testall.g",
-  "Version": "2026.10-02"
+  "Version": "2026.12-01"
 }
