@@ -1,11 +1,11 @@
 {
   "AbstractHTML": "<span class=\"pkgname\">ModulePresentationsForCAP</span> provides the category of finitely presented modules over a computable ring.",
   "ArchiveFormats": ".tar.gz .zip",
-  "ArchiveSHA256": "05da36d00631c28b95922572c2e729c11a130c7c916ad2ad15d855f7fce28580",
-  "ArchiveSize": 217706,
-  "ArchiveURL": "https://github.com/homalg-project/CAP_project/releases/download/ModulePresentationsForCAP-2026.10-01/ModulePresentationsForCAP-2026.10-01",
+  "ArchiveSHA256": "faa287dd035daebd09b4c11f45347e909699e13eb9645b1969a6d035612992ec",
+  "ArchiveSize": 207945,
+  "ArchiveURL": "https://github.com/homalg-project/CAP_project/releases/download/ModulePresentationsForCAP-2026.12-01/ModulePresentationsForCAP-2026.12-01",
   "AvailabilityTest": null,
-  "Date": "2026-10-19",
+  "Date": "2026-12-01",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">= 4.13.0",
@@ -59,7 +59,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "85a3c77a2b0e1fed7fbb7e4056e519d6e3eab708176e13432c06d484322aceec",
+  "PackageInfoSHA256": "89eeee2a20bbe2fb21c9434b233748f025671faa11741dbee6748142b12201ea",
   "PackageInfoURL": "https://homalg-project.github.io/CAP_project/ModulePresentationsForCAP/PackageInfo.g",
   "PackageName": "ModulePresentationsForCAP",
   "PackageWWWHome": "https://homalg-project.github.io/pkg/ModulePresentationsForCAP",
@@ -105,5 +105,5 @@
   },
   "Subtitle": "Category R-pres for CAP",
   "TestFile": "tst/testall.g",
-  "Version": "2026.10-01"
+  "Version": "2026.12-01"
 }
