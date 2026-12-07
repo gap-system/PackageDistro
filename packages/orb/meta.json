@@ -1,15 +1,16 @@
 {
   "AbstractHTML": "The <span class=\"pkgname\">orb</span> package is about enumerating orbits in various ways.",
   "ArchiveFormats": ".tar.gz",
-  "ArchiveSHA256": "73911bab4b31ae0f1771e76c1e3b9389100c6ede4ad27f27724cd4dc1239cb28",
-  "ArchiveURL": "https://github.com/gap-packages/orb/releases/download/v5.1.0/orb-5.1.0",
+  "ArchiveSHA256": "0aad7ffe138b0843dcff4732ec3f71303284edcb55cbb847f0a6b4e1d3235866",
+  "ArchiveSize": 905803,
+  "ArchiveURL": "https://github.com/gap-packages/orb/releases/download/v5.1.1/orb-5.1.1",
   "AutoDoc": {
     "TitlePage": {
       "Copyright": "&copyright; 2005-2014 by Jürgen Müller, Max Neunhöffer and Felix Noeske<P/>\n\nThis program is free software: you can redistribute it and/or modify\nit under the terms of the GNU General Public License as published by\nthe Free Software Foundation, either version 3 of the License, or\n(at your option) any later version.\n\nThis program is distributed in the hope that it will be useful,\nbut WITHOUT ANY WARRANTY; without even the implied warranty of\nMERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\nGNU General Public License for more details.\n\nYou should have received a copy of the GNU General Public License\nalong with this program.  If not, see\n<URL><Link>https://www.gnu.org/licenses/</Link></URL>.\n"
     }
   },
   "AvailabilityTest": null,
-  "Date": "2026-03-31",
+  "Date": "2026-12-07",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">=4.12",
@@ -18,6 +19,12 @@
       [
         "IO",
         ">= 3.3"
+      ]
+    ],
+    "TestPackages": [
+      [
+        "cvec",
+        ">= 2.7"
       ]
     ]
   },
@@ -41,7 +48,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "a41caafba7efdf7281df16534b099b9ed578a6a851e20cd74c2bc4315cbfcd82",
+  "PackageInfoSHA256": "617b121495d66a0fb8c5afe1daf1f5fbfc8d357b7be3e9b29aa8878a1c9fc501",
   "PackageInfoURL": "https://gap-packages.github.io/orb/PackageInfo.g",
   "PackageName": "orb",
   "PackageWWWHome": "https://gap-packages.github.io/orb",
@@ -97,5 +104,5 @@
   },
   "Subtitle": "Methods to enumerate orbits",
   "TestFile": "tst/testall.g",
-  "Version": "5.1.0"
+  "Version": "5.1.1"
 }
