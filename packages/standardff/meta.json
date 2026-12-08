@@ -1,10 +1,11 @@
 {
   "AbstractHTML": "",
   "ArchiveFormats": ".tar.gz",
-  "ArchiveSHA256": "7e9ffeb9dbe0ddab862a524b1379c09732ef7b40bea2b04ce01db3fb9c27e28e",
-  "ArchiveURL": "https://www.math.rwth-aachen.de/~Frank.Luebeck/gap/StandardFF//StandardFF-1.0",
+  "ArchiveSHA256": "ebe19bc5e6f150d41366223141dec44e0aad58b40d6bfd04abccd9b6f21256db",
+  "ArchiveSize": 471849,
+  "ArchiveURL": "https://www.math.rwth-aachen.de/~Frank.Luebeck/gap/StandardFF//StandardFF-1.1",
   "AvailabilityTest": null,
-  "Date": "2023-09-13",
+  "Date": "2026-12-03",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">= 4.12",
@@ -39,7 +40,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "f5594c8255228ed2226c609f6415ff79b30530d10bfb7e33619f484d1691f813",
+  "PackageInfoSHA256": "2f2af0602a30c7d2ba19b2a30fbced5b6b5097b7866d5ffa0d5f62b5c78c32f2",
   "PackageInfoURL": "https://www.math.rwth-aachen.de/~Frank.Luebeck/gap/StandardFF/PackageInfo.g",
   "PackageName": "StandardFF",
   "PackageWWWHome": "https://www.math.rwth-aachen.de/~Frank.Luebeck/gap/StandardFF/",
@@ -63,5 +64,5 @@
   },
   "Subtitle": "Standard finite fields and cyclic generators",
   "TestFile": "tst/testall.g",
-  "Version": "1.0"
+  "Version": "1.1"
 }
