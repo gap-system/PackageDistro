@@ -1,0 +1,22 @@
+{
+  "current": "master/2026/12/08_02-34-36",
+  "last": "master/2026/12/08_02-09-40",
+  "total": 174,
+  "failure": 1,
+  "success": 170,
+  "skipped": 3,
+  "failures_changed": [
+    "semigroups"
+  ],
+  "failures_current": [
+    "semigroups"
+  ],
+  "new": 0,
+  "removed": 0,
+  "failure_changed": 1,
+  "success_changed": 105,
+  "skipped_changed": 0,
+  "failure_same": 0,
+  "success_same": 65,
+  "skipped_same": 3
+}
