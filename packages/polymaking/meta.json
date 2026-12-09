@@ -1,21 +1,25 @@
 {
   "AbstractHTML": "This package provides a very basic interface to the polymake program by Ewgenij Gawrilow, Michael Joswig et al.",
   "ArchiveFormats": ".tar.gz",
-  "ArchiveSHA256": "2f006c427a9443b58c16a8441405261a86b951a7e2e5854ea4fa348946342604",
-  "ArchiveURL": "https://github.com/gap-packages/polymaking/releases/download/v0.8.9/polymaking-0.8.9",
+  "ArchiveSHA256": "9a0b21f178ed4dab06a5ec14611d9fac96da696b8267c46c929c9fbe13aba3ee",
+  "ArchiveSize": 224062,
+  "ArchiveURL": "https://github.com/gap-packages/polymaking/releases/download/v0.9.0/polymaking-0.9.0",
   "AutoDoc": {
     "TitlePage": {
       "Abstract": "\n            This package provides a very basic interface to the polymake\n            program by Ewgenij Gawrilow, Michael Joswig et al. <Cite\n            Key=\"polymake\"></Cite>. The polymake program itself is not\n            included.\n        ",
       "Acknowledgements": "\n          This work has been supported by Marie Curie Grant No. MTKD-CT-2006-042685\n        ",
       "Copyright": "\n            &copyright; 2007--2013 Marc Roeder. <P/>\n\n            This package is distributed under the terms of the GNU General\n            Public License version 2 or later (at your convenience). See the\n            file \"LICENSE\" or\n            <URL>https://www.gnu.org/copyleft/gpl.html</URL>\n        ",
-      "Version": "Version 0.8.9"
+      "Version": "Version 0.9.0"
     }
   },
   "AvailabilityTest": null,
-  "Date": "2026-04-09",
+  "Date": "2026-12-08",
   "Dependencies": {
     "ExternalConditions": [
-      "polymake (https://www.polymake.org) must be installed"
+      [
+        "polymake must be installed",
+        "https://www.polymake.org"
+      ]
     ],
     "GAP": ">=4.8",
     "NeededOtherPackages": [],
@@ -47,7 +51,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "e049745e547ec4dda14f75a46436747eac3ccf4d9ccc581b2e74b70d19dafb38",
+  "PackageInfoSHA256": "8a6b70d392d80cbd17eca6e9c3d257ce9ec8d43fa47ac1941824908e61d597ac",
   "PackageInfoURL": "https://gap-packages.github.io/polymaking/PackageInfo.g",
   "PackageName": "polymaking",
   "PackageWWWHome": "https://gap-packages.github.io/polymaking/",
@@ -74,5 +78,5 @@
   },
   "Subtitle": "Interfacing the geometry software polymake",
   "TestFile": "tst/testall.g",
-  "Version": "0.8.9"
+  "Version": "0.9.0"
 }
