@@ -1,25 +1,28 @@
 {
   "AbstractHTML": "The <span class=\"pkgname\">JupyterViz</span> package    adds visualization tools for use in Jupyter Notebooks    or from the GAP REPL.  Those tools can be used to make    charts, graphs, and arbitrary other visualizations.",
   "ArchiveFormats": ".tar.gz",
-  "ArchiveSHA256": "e9cb319ad599643259b8e8bb680a8a293fb29db2aff2b27cd8c358351b4d00f1",
-  "ArchiveURL": "https://github.com/nathancarter/jupyterviz/releases/download/v1.5.6/jupyterviz-1.5.6",
+  "ArchiveSHA256": "234a8c4839eee9b5b8f48e5f28d228a4d3e4452ecd7b09112e0d44388be439cc",
+  "ArchiveSize": 3450271,
+  "ArchiveURL": "https://github.com/gap-packages/jupyterviz/releases/download/v1.5.7/jupyterviz-1.5.7",
   "AvailabilityTest": null,
-  "Date": "2022-08-16",
+  "Date": "2026-12-08",
   "Dependencies": {
-    "GAP": ">= 4.9",
+    "GAP": ">= 4.10",
     "NeededOtherPackages": [
       [
         "json",
         "2.0.0"
-      ],
-      [
-        "GAPDoc",
-        "1.3"
       ]
     ],
-    "SuggestedOtherPackages": []
+    "SuggestedOtherPackages": [],
+    "TestPackages": [
+      [
+        "JupyterKernel",
+        ">= 1.0"
+      ]
+    ]
   },
-  "IssueTrackerURL": "https://github.com/nathancarter/jupyterviz/issues",
+  "IssueTrackerURL": "https://github.com/gap-packages/jupyterviz/issues",
   "Keywords": [
     "Jupyter Notebook",
     "visualization",
@@ -42,30 +45,36 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "b303f0a2abb0e8b7e1f3e4f0eb89e82bde701dc1659441e0b4f9f2fafa33788c",
-  "PackageInfoURL": "https://nathancarter.github.io/jupyterviz/PackageInfo.g",
+  "PackageInfoSHA256": "6c05403f8f8d6ce54f6205713638dc46642f11aace21879f4e9120b09d764936",
+  "PackageInfoURL": "https://gap-packages.github.io/jupyterviz/PackageInfo.g",
   "PackageName": "JupyterViz",
-  "PackageWWWHome": "https://nathancarter.github.io/jupyterviz",
+  "PackageWWWHome": "https://gap-packages.github.io/jupyterviz",
   "Persons": [
     {
       "Email": "ncarter@bentley.edu",
       "FirstNames": "Nathan",
       "Institution": "Bentley University",
       "IsAuthor": true,
-      "IsMaintainer": true,
+      "IsMaintainer": false,
       "LastName": "Carter",
       "Place": "Waltham",
       "PostalAddress": "175 Forest St.\nWaltham, MA  02452\nUSA",
       "WWWHome": "http://nathancarter.github.io"
+    },
+    {
+      "Email": "support@gap-system.org",
+      "FirstNames": "The",
+      "IsAuthor": false,
+      "IsMaintainer": true,
+      "LastName": "GAP Team"
     }
   ],
-  "README_URL": "https://nathancarter.github.io/jupyterviz/README.md",
+  "README_URL": "https://gap-packages.github.io/jupyterviz/README.md",
   "SourceRepository": {
     "Type": "git",
-    "URL": "https://github.com/nathancarter/jupyterviz"
+    "URL": "https://github.com/gap-packages/jupyterviz"
   },
   "Subtitle": "Visualization Tools for Jupyter and the GAP REPL",
-  "SupportEmail": "ncarter@bentley.edu",
   "TestFile": "tst/testall.g",
-  "Version": "1.5.6"
+  "Version": "1.5.7"
 }
