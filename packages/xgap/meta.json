@@ -1,13 +1,14 @@
 {
   "AbstractHTML": "The <span class=\"pkgname\">XGAP</span> package allows to use graphics in GAP.",
   "ArchiveFormats": ".tar.gz",
-  "ArchiveSHA256": "5330f59825c662670cb5e40f6500c76c318760c7dd403cfb40ed8772ed93a3ff",
-  "ArchiveURL": "https://github.com/gap-packages/xgap/releases/download/v4.33/xgap-4.33",
+  "ArchiveSHA256": "e9ae8bcdc4a2a09629ffc8e12205d9cc59ff23744f525c5ba151751be0cdef42",
+  "ArchiveSize": 631129,
+  "ArchiveURL": "https://github.com/gap-packages/xgap/releases/download/v4.34/xgap-4.34",
   "AvailabilityTest": null,
-  "Date": "2025-09-14",
+  "Date": "2026-12-08",
   "Dependencies": {
     "ExternalConditions": [],
-    "GAP": ">=4.7",
+    "GAP": ">=4.11",
     "NeededOtherPackages": [],
     "SuggestedOtherPackages": []
   },
@@ -26,7 +27,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "d57155f6333310be31fe2f5c962114432448a89124513c22cb4fb378d6de7120",
+  "PackageInfoSHA256": "f0a33ba6c2921c18303bda801296ffa716fc47eca082b96cfdbce5a3f86ee2c1",
   "PackageInfoURL": "https://gap-packages.github.io/xgap/PackageInfo.g",
   "PackageName": "XGAP",
   "PackageWWWHome": "https://gap-packages.github.io/xgap",
@@ -66,5 +67,5 @@
   },
   "Subtitle": "a graphical user interface for GAP",
   "TestFile": "tst/testall.g",
-  "Version": "4.33"
+  "Version": "4.34"
 }
