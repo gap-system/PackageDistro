@@ -1,14 +1,14 @@
 {
   "AbstractHTML": "This package provides functions for the complete enumeration of relative difference sets.",
   "ArchiveFormats": ".tar.gz",
-  "ArchiveSHA256": "b423cb715289e3779750e473ba3b8026983951fafecc385083a5a8fae9e8ad5c",
-  "ArchiveSize": 409987,
-  "ArchiveURL": "https://github.com/gap-packages/rds/releases/download/v1.10/rds-1.10",
+  "ArchiveSHA256": "773bdc87056d071da6431daa2f57b159e62484d9bf471e063073aa35d2b77a91",
+  "ArchiveSize": 565405,
+  "ArchiveURL": "https://github.com/gap-packages/rds/releases/download/v1.11/rds-1.11",
   "AvailabilityTest": null,
-  "Date": "2026-08-02",
+  "Date": "2026-12-08",
   "Dependencies": {
     "ExternalConditions": [],
-    "GAP": ">=4.8",
+    "GAP": ">=4.12",
     "NeededOtherPackages": [
       [
         "DESIGN",
@@ -36,17 +36,16 @@
   "PackageDoc": [
     {
       "ArchiveURLSubset": [
-        "doc",
-        "htm"
+        "doc"
       ],
       "BookName": "RDS",
-      "HTMLStart": "htm/chapters.htm",
+      "HTMLStart": "doc/chap0_mj.html",
       "LongTitle": "Relative Difference Sets",
       "PDFFile": "doc/manual.pdf",
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "db7eb975138fecc96c0ad2baea89df84906e48112f501f0ed1ac0f4821b58790",
+  "PackageInfoSHA256": "7c2636e8435b2c40c161449a64ae0565f24cca1dffe7f24a1f6fb38218beb510",
   "PackageInfoURL": "https://gap-packages.github.io/rds/PackageInfo.g",
   "PackageName": "RDS",
   "PackageWWWHome": "https://gap-packages.github.io/rds/",
@@ -74,5 +73,5 @@
   },
   "Subtitle": "A package for searching relative difference sets",
   "TestFile": "tst/testall.g",
-  "Version": "1.10"
+  "Version": "1.11"
 }
