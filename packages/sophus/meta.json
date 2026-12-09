@@ -1,8 +1,9 @@
 {
   "AbstractHTML": "",
   "ArchiveFormats": ".tar.gz",
-  "ArchiveSHA256": "cd7f173d7122b1e72a1f8ae3131e7685cd586dd362bd7efd21fe542fac5411c3",
-  "ArchiveURL": "https://github.com/gap-packages/sophus/releases/download/v1.27/sophus-1.27",
+  "ArchiveSHA256": "a3528a1c9844473172cc1e49399126263ae8b02ee772eacdc84e5be8d5654863",
+  "ArchiveSize": 234685,
+  "ArchiveURL": "https://github.com/gap-packages/sophus/releases/download/v1.28/sophus-1.28",
   "AutoDoc": {
     "TitlePage": {
       "Abstract": "\n&Sophus; is a GAP4 package to compute with nilpotent\nLie algebras over finite prime fields. In particular, the package can be\nused to compute certain central extensions and the automorphism group\nof such Lie algebras. &Sophus; also enables its user to test\nisomorphism between two nilpotent Lie algebras. The author of the\npackage used it to construct all Lie algebras of dimension at most 9\nover <Math>\\mathbb F_2</Math>.\n",
@@ -11,10 +12,10 @@
     }
   },
   "AvailabilityTest": null,
-  "Date": "2022-08-09",
+  "Date": "2026-12-08",
   "Dependencies": {
     "ExternalConditions": [],
-    "GAP": ">= 4.8",
+    "GAP": ">= 4.12",
     "NeededOtherPackages": [
       [
         "autpgrp",
@@ -33,7 +34,6 @@
       "ArchiveURLSubset": [
         "doc"
       ],
-      "Autoload": true,
       "BookName": "Sophus",
       "HTMLStart": "doc/chap0_mj.html",
       "LongTitle": "Computing with nilpotent Lie algebras",
@@ -41,7 +41,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "82d4f4767c590341108445e2a5bb5e4c5c0523d11ce32c0b6ddbe53a949004ff",
+  "PackageInfoSHA256": "d07d2e5fc44909bb73eb6363a0fa67240e49968d46f4a7fd2288e8c371d866d9",
   "PackageInfoURL": "https://gap-packages.github.io/sophus/PackageInfo.g",
   "PackageName": "Sophus",
   "PackageWWWHome": "https://gap-packages.github.io/sophus/",
@@ -72,5 +72,5 @@
   },
   "Subtitle": "Computing in nilpotent Lie algebras",
   "TestFile": "tst/testall.g",
-  "Version": "1.27"
+  "Version": "1.28"
 }
