@@ -1,23 +1,24 @@
 {
   "AbstractHTML": "<span class=\"pkgname\">FinInG</span> is a package for computation in Finite Incidence Geometry. It provides users with the basic tools to work in  various areas of finite geometry from the realms of projective spaces to the flat  lands of generalised polygons. The algebraic power of GAP is employed, particularly  in its facility with matrix and permutation groups.",
   "ArchiveFormats": ".tar.gz .tar.bz2",
-  "ArchiveSHA256": "844d76472a13458c508d76e185b275158d16ae89a26cc0fe795d7e3946e1c321",
-  "ArchiveURL": "https://github.com/gap-packages/FinInG/releases/download/v1.5.6/fining-1.5.6",
+  "ArchiveSHA256": "75f2fe5183afeb62e98284b47069fb8ed62041ca04a64438f4c2e9538353bfb5",
+  "ArchiveSize": 4034814,
+  "ArchiveURL": "https://github.com/gap-packages/FinInG/releases/download/v1.5.7/fining-1.5.7",
   "AutoDoc": {
     "MainPage": false,
     "TitlePage": false,
     "entities": {
-      "DATE": "27/07/2023",
-      "VERSION": "1.5.6",
-      "YEAR": "2023"
+      "DATE": "08/12/2026",
+      "VERSION": "1.5.7",
+      "YEAR": "2026"
     }
   },
   "AvailabilityTest": null,
-  "BannerString": "---------------------------------------------------------------------\n             ______________       ________      _________            \n             ___  ____/__(_)__________  _/________  ____/            \n             __  /_   __  /__  __ __  / __  __   / __              \n             _  __/   _  / _  / / /_/ /  _  / / / /_/ /              \n             /_/      /_/  /_/ /_//___/  /_/ /_/____/               \n---------------------------------------------------------------------\nLoading  FinInG 1.5.6 (Finite Incidence Geometry) \nby John Bamberg (http://school.maths.uwa.edu.au/~bamberg/)\n   Anton Betten (http://www.math.colostate.edu/~betten)\n   Philippe Cara (http://homepages.vub.ac.be/~pcara)\n   Jan De Beule (http://www.debeule.eu)\n   Michel Lavrauw (http://people.sabanciuniv.edu/~mlavrauw/)\n   Max Neunhoeffer (http://www-groups.mcs.st-and.ac.uk/~neunhoef/)\nFor help, type: ?FinInG \n---------------------------------------------------------------------\n",
-  "Date": "2023-07-27",
+  "BannerString": "---------------------------------------------------------------------\n             ______________       ________      _________            \n             ___  ____/__(_)__________  _/________  ____/            \n             __  /_   __  /__  __ __  / __  __   / __              \n             _  __/   _  / _  / / /_/ /  _  / / / /_/ /              \n             /_/      /_/  /_/ /_//___/  /_/ /_/____/               \n---------------------------------------------------------------------\nLoading  FinInG 1.5.7 (Finite Incidence Geometry) \nby John Bamberg (https://johnbamberg.github.io)\n   Anton Betten (https://www.math.colostate.edu/~betten)\n   Philippe Cara (https://wids.research.vub.be/nl/philippe-cara)\n   Jan De Beule (https://wids.research.vub.be/en/node/149)\n   Michel Lavrauw (https://mlavrauw.github.io)\n   Max Neunhoeffer\nFor help, type: ?FinInG \n---------------------------------------------------------------------\n",
+  "Date": "2026-12-08",
   "Dependencies": {
     "ExternalConditions": [],
-    "GAP": ">=4.10",
+    "GAP": ">=4.13",
     "NeededOtherPackages": [
       [
         "cvec",
@@ -26,10 +27,6 @@
       [
         "Forms",
         ">=1.2.5"
-      ],
-      [
-        "GAPDoc",
-        ">= 1.6.3"
       ],
       [
         "GenSS",
@@ -65,80 +62,83 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "cbc41697ba2c0dc9011442dc72f9b955209ea0fcf0f9c40a0839eda99ca5e1bc",
+  "PackageInfoSHA256": "99d7241e49f0e3f85701fb8658367b15137231ee0973e39a8d661c3a98f9787e",
   "PackageInfoURL": "https://gap-packages.github.io/FinInG/PackageInfo.g",
   "PackageName": "FinInG",
   "PackageWWWHome": "https://gap-packages.github.io/FinInG",
   "Persons": [
     {
-      "Email": "bamberg@maths.uwa.edu.au",
+      "Email": "john.bamberg@uwa.edu.au",
       "FirstNames": "John",
+      "GitHubUsername": "johnbamberg",
       "Institution": "The University of Western Australia",
       "IsAuthor": true,
       "IsMaintainer": true,
       "LastName": "Bamberg",
       "Place": "Perth",
-      "PostalAddress": "John Bamberg\nSchool of Mathematics and Statistics\nThe University of Western Australia\n35 Stirling Highway\nCrawleyY WA 6009, Perth\nAustralia",
-      "WWWHome": "http://school.maths.uwa.edu.au/~bamberg/"
+      "PostalAddress": "School of Mathematics and Statistics\nThe University of Western Australia\n35 Stirling Highway\nCrawley WA 6009, Perth\nAustralia",
+      "WWWHome": "https://johnbamberg.github.io"
     },
     {
       "Email": "betten@math.colostate.edu",
       "FirstNames": "Anton",
+      "GitHubUsername": "abetten",
       "Institution": "Colorado State University",
       "IsAuthor": true,
       "IsMaintainer": false,
       "LastName": "Betten",
       "Place": "Colorado",
-      "PostalAddress": "Anton Betten\nDepartment of Mathematics\nColorado State University\nFort Collins, CO 80523\nUSA",
-      "WWWHome": "http://www.math.colostate.edu/~betten"
+      "PostalAddress": "Department of Mathematics\nColorado State University\nFort Collins, CO 80523\nUSA",
+      "WWWHome": "https://www.math.colostate.edu/~betten"
     },
     {
-      "Email": "pcara@vub.ac.be",
+      "Email": "Philippe.Cara@vub.be",
       "FirstNames": "Philippe",
+      "GitHubUsername": "pcara",
       "Institution": "Vrije Universiteit Brussel",
       "IsAuthor": true,
       "IsMaintainer": true,
       "LastName": "Cara",
       "Place": "Brussel",
-      "PostalAddress": "Philippe Cara\nDepartment of Mathematics\nVrije Universiteit Brussel\nPleinlaan 2\nB-1050 Brussel\nBelgium",
-      "WWWHome": "http://homepages.vub.ac.be/~pcara"
+      "PostalAddress": "Department of Mathematics\nVrije Universiteit Brussel\nPleinlaan 2\nB-1050 Brussel\nBelgium",
+      "WWWHome": "https://wids.research.vub.be/nl/philippe-cara"
     },
     {
-      "Email": "jan@debeule.eu",
+      "Email": "Jan.De.Beule@vub.be",
       "FirstNames": "Jan",
+      "GitHubUsername": "jdebeule",
       "Institution": "Vrije Universiteit Brussel",
       "IsAuthor": true,
       "IsMaintainer": true,
       "LastName": "De Beule",
       "Place": "Brussels",
-      "PostalAddress": "Jan De Beule\nDepartment of Mathematics\nVrije Universiteit Brussel\nPleinlaan 2\nB-1050 Brussel\nBelgium",
-      "WWWHome": "http://www.debeule.eu"
+      "PostalAddress": "Department of Mathematics\nVrije Universiteit Brussel\nPleinlaan 2\nB-1050 Brussel\nBelgium",
+      "WWWHome": "https://wids.research.vub.be/en/node/149"
     },
     {
-      "Email": "michel.lavrauw@unipd.it",
+      "Email": "michel.lavrauw@famnit.upr.si",
       "FirstNames": "Michel",
-      "Institution": "Sabancı Üniversitesi, and Università degli Studi di Padova",
+      "GitHubUsername": "mlavrauw",
+      "Institution": "University of Primorska",
       "IsAuthor": true,
       "IsMaintainer": true,
       "LastName": "Lavrauw",
-      "Place": "Istanbul, and Vicenza",
-      "PostalAddress": "Michel Lavrauw\nFaculty of Engineering and Natural Sciences\nSabanci Universitesi\nIstanbul\nTurkey\n",
-      "WWWHome": "http://people.sabanciuniv.edu/~mlavrauw/"
+      "Place": "Koper",
+      "PostalAddress": "Department of Mathematics \nFaculty of Mathematics, Natural Sciences and Information Technologies \nUniversity of Primorska\nGlagoljaška 8 \n6000 Koper\nSlovenia",
+      "WWWHome": "https://mlavrauw.github.io"
     },
     {
-      "Email": "neunhoef@mcs.st-and.ac.uk",
+      "Email": "max@9hoeffer.de",
       "FirstNames": "Max",
-      "Institution": "University of St Andrews",
+      "GitHubUsername": "neunhoef",
       "IsAuthor": true,
       "IsMaintainer": false,
-      "LastName": "Neunhoeffer",
-      "Place": "St Andrews",
-      "PostalAddress": "Max Neunhoeffer\nSchool of Mathematics and Statistics\nUniversity of St Andrews\nMathematical Institute\nNorth Haugh\nSt Andrews, Fife KY16 9SS\nScotland, UK",
-      "WWWHome": "http://www-groups.mcs.st-and.ac.uk/~neunhoef/"
+      "LastName": "Neunhoeffer"
     },
     {
       "Email": "mhorn@rptu.de",
       "FirstNames": "Max",
+      "GitHubUsername": "fingolfin",
       "Institution": "RPTU Kaiserslautern-Landau",
       "IsAuthor": false,
       "IsMaintainer": true,
@@ -155,5 +155,5 @@
   },
   "Subtitle": "Finite Incidence Geometry",
   "TestFile": "tst/testall.g",
-  "Version": "1.5.6"
+  "Version": "1.5.7"
 }
