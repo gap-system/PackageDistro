@@ -1,19 +1,20 @@
 {
   "AbstractHTML": "The <span class=\"pkgname\">ANUPQ</span> package provides an interactive    interface to the p-quotient, p-group generation and standard presentation    algorithms of the ANU pq C program.",
   "ArchiveFormats": ".tar.gz .tar.bz2",
-  "ArchiveSHA256": "6a1b25ddcdb05abd933911f8e0e718b195d24b502e5d098d4b431db5f371ffc2",
-  "ArchiveURL": "https://github.com/gap-packages/anupq/releases/download/v3.3.3/anupq-3.3.3",
+  "ArchiveSHA256": "9a4433c3fe5de129671d7a314eeba7798dca8bbe86b722f7fd34e3c4994231a0",
+  "ArchiveSize": 1428015,
+  "ArchiveURL": "https://github.com/gap-packages/anupq/releases/download/v3.4.0/anupq-3.4.0",
   "AutoDoc": {
     "entities": {
       "AutPGrp": "<Package>AutPGrp</Package>",
-      "RELEASEDATE": "25 November 2025",
-      "RELEASEYEAR": "2025",
-      "VERSION": "3.3.3"
+      "RELEASEDATE": "10 December 2026",
+      "RELEASEYEAR": "2026",
+      "VERSION": "3.4.0"
     }
   },
   "AvailabilityTest": null,
   "BannerFunction": null,
-  "Date": "2025-11-25",
+  "Date": "2026-12-10",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">= 4.9",
@@ -45,7 +46,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "1ec3664cf0a8f85148242546838c6cd317ca8306211fc072b1641eab7bab0f0a",
+  "PackageInfoSHA256": "0e6e2ee6828ccf65752bb1ac0b0c1fe8833774a8e4dd6c184073e4ddce4f28dc",
   "PackageInfoURL": "https://gap-packages.github.io/anupq/PackageInfo.g",
   "PackageName": "ANUPQ",
   "PackageWWWHome": "https://gap-packages.github.io/anupq/",
@@ -96,6 +97,6 @@
     "URL": "https://github.com/gap-packages/anupq"
   },
   "Subtitle": "ANU p-Quotient",
-  "TestFile": "tst/testinstall.g",
-  "Version": "3.3.3"
+  "TestFile": "tst/testall.g",
+  "Version": "3.4.0"
 }
