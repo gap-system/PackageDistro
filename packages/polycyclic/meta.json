@@ -1,8 +1,9 @@
 {
   "AbstractHTML": "This package provides various algorithms for computations with polycyclic groups defined by polycyclic presentations.",
   "ArchiveFormats": ".tar.gz",
-  "ArchiveSHA256": "334416c8aeb8bcd0a2b58b16cba590ea26fa8d54d275a0bdcf5999b889c13317",
-  "ArchiveURL": "https://github.com/gap-packages/polycyclic/releases/download/v2.18/polycyclic-2.18",
+  "ArchiveSHA256": "b81ba545acd696eae2ed9ddaee91a08cc0f94f90852e55196389ccbf19419a0d",
+  "ArchiveSize": 828901,
+  "ArchiveURL": "https://github.com/gap-packages/polycyclic/releases/download/v2.19/polycyclic-2.19",
   "AutoDoc": {
     "TitlePage": {
       "Acknowledgements": "\nWe appreciate very much all past and future comments, suggestions and\ncontributions to this package and its documentation provided by &GAP;\nusers and developers.",
@@ -10,7 +11,7 @@
     }
   },
   "AvailabilityTest": null,
-  "Date": "2026-04-09",
+  "Date": "2026-12-09",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">= 4.12",
@@ -69,7 +70,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "3a52fab365915e99ebb6e2924bc5baa4ca90c409033357b272a8925a58588b5d",
+  "PackageInfoSHA256": "af2cc6d3e672b0566088c19be98483ae8eac155ebc311c4e2e1f98b7c3d58c6b",
   "PackageInfoURL": "https://gap-packages.github.io/polycyclic/PackageInfo.g",
   "PackageName": "Polycyclic",
   "PackageWWWHome": "https://gap-packages.github.io/polycyclic/",
@@ -136,5 +137,5 @@
   },
   "Subtitle": "Computation with polycyclic groups",
   "TestFile": "tst/testall.g",
-  "Version": "2.18"
+  "Version": "2.19"
 }
