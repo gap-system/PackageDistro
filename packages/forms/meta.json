@@ -1,17 +1,17 @@
 {
   "AbstractHTML": "This package can be used for work with sesquilinear and quadratic forms on finite vector spaces; objects that are used to describe polar spaces and classical groups.",
   "ArchiveFormats": ".tar.gz .zip .tar.bz2",
-  "ArchiveSHA256": "a5c823b0fc4d68f2bfbf9e30d4792ea501b413c7636596aae1be6407140f7e54",
-  "ArchiveSize": 523964,
-  "ArchiveURL": "https://github.com/gap-packages/forms/releases/download/v1.3.0/forms-1.3.0",
+  "ArchiveSHA256": "2b0cf951902ee654704e4b77985a97eb0f0d4ac7d82c6d56e7c1a0c312f68515",
+  "ArchiveSize": 617557,
+  "ArchiveURL": "https://github.com/gap-packages/forms/releases/download/v1.4.0/forms-1.4.0",
   "AutoDoc": {
     "TitlePage": {
       "Copyright": "&copyright; 2015-2026 by the authors<P/>\n\nThis package may be distributed under the terms and conditions of the GNU Public License Version 2 or (at your option) any later version.\n"
     }
   },
   "AvailabilityTest": null,
-  "BannerString": "---------------------------------------------------------------------\nLoading 'Forms' 1.3.0 (17/05/2026)\nby John Bamberg (https://johnbamberg.github.io)\n   Jan De Beule (http://www.debeule.eu)\nFor help, type: ?Forms \n---------------------------------------------------------------------\n",
-  "Date": "2026-05-17",
+  "BannerString": "---------------------------------------------------------------------\nLoading 'Forms' 1.4.0 (09/12/2026)\nby John Bamberg (https://johnbamberg.github.io)\n   Jan De Beule (http://www.debeule.eu)\nFor help, type: ?Forms \n---------------------------------------------------------------------\n",
+  "Date": "2026-12-09",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">=4.9",
@@ -37,7 +37,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "b848d6b5f3b53c45ad1dc09dce764a0afb85f33dd1804e6bb74f10e83f5ae332",
+  "PackageInfoSHA256": "eb69daccec0c708a4da9373e51d32302b740acc745ecf4bd95aab16387944330",
   "PackageInfoURL": "https://gap-packages.github.io/forms/PackageInfo.g",
   "PackageName": "Forms",
   "PackageWWWHome": "https://gap-packages.github.io/forms",
@@ -86,5 +86,5 @@
   },
   "Subtitle": "Sesquilinear and Quadratic",
   "TestFile": "tst/testall.g",
-  "Version": "1.3.0"
+  "Version": "1.4.0"
 }
