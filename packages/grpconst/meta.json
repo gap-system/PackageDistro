@@ -1,11 +1,11 @@
 {
   "AbstractHTML": "The <span class=\"pkgname\">GrpConst</span> package contains methods to construct up to isomorphism the groups of a given order. The FrattiniExtensionMethod constructs all soluble groups of a given order. On request it gives only those that are (or are not) nilpotent or supersoluble or that do (or do not) have normal Sylow subgroups for some given set of primes. The CyclicSplitExtensionMethod constructs all groups having a normal Sylow subgroup for orders of the type p^n * q. The method relies on the availability of a list of all groups of order p^n. The UpwardsExtensions algorithm takes as input a permutation group G and a positive integer s and returns a list of permutation groups, one for each extension of G by a soluble group of order a divisor of s. This method can be used to construct the non-soluble groups of a given order by taking the perfect groups of certain orders as input for G. The programs in this package have been used to construct a large part of the Small Groups library.",
   "ArchiveFormats": ".tar.gz",
-  "ArchiveSHA256": "a103d5774d59ebdadb48aa479ca223819b3c76664437a830981f1066dd17fd27",
-  "ArchiveSize": 242080,
-  "ArchiveURL": "https://github.com/gap-packages/grpconst/releases/download/v2.7.0/grpconst-2.7.0",
+  "ArchiveSHA256": "65eab75d895a10e6fa22af754390a198fdc5a5e1ea638c1828224bc37028c6e0",
+  "ArchiveSize": 322607,
+  "ArchiveURL": "https://github.com/gap-packages/grpconst/releases/download/v2.7.1/grpconst-2.7.1",
   "AvailabilityTest": null,
-  "Date": "2026-08-14",
+  "Date": "2026-12-11",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">=4.11",
@@ -45,7 +45,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "3374b4dfb50f837b9c8e00745c9f0ea4d3c3ac6e3fd59d3506212e2a535425cf",
+  "PackageInfoSHA256": "fff7470a27d53525544642366b75374f3bce66ebb7e3dfaa7bdf013a3e406eed",
   "PackageInfoURL": "https://gap-packages.github.io/grpconst/PackageInfo.g",
   "PackageName": "GrpConst",
   "PackageWWWHome": "https://gap-packages.github.io/grpconst/",
@@ -88,5 +88,5 @@
   },
   "Subtitle": "Constructing the Groups of a Given Order",
   "TestFile": "tst/testall.g",
-  "Version": "2.7.0"
+  "Version": "2.7.1"
 }
