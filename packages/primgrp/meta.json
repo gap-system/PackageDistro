@@ -1,21 +1,24 @@
 {
   "AbstractHTML": "The <span class=\"pkgname\">PrimGrp</span> package provides the library   of primitive permutation groups which includes, up to permutation isomorphism   (i.e., up to conjugacy in the corresponding symmetric group), all primitive   permutation groups of degree &lt; 8192.",
   "ArchiveFormats": ".tar.gz",
-  "ArchiveSHA256": "2e733c10dbe7a904aac8eb8dd2c2cf1de2ecf7476b7d0fbf763866f22f489979",
-  "ArchiveSize": 14604533,
-  "ArchiveURL": "https://github.com/gap-packages/primgrp/releases/download/v4.0.3/primgrp-4.0.3",
+  "ArchiveSHA256": "4edca152a68a4bc975980e01e1b7a2efe332a7fd58f55d2f08261dc8a566c623",
+  "ArchiveSize": 12894689,
+  "ArchiveURL": "https://github.com/gap-packages/primgrp/releases/download/v5.0.0/primgrp-5.0.0",
   "AutoDoc": {
+    "TitlePage": {
+      "Abstract": "\n            <Index Key=\"PrimGrp package\">&primgrp; package</Index>\n            The &GAP; package &primgrp; provides the library of primitive\n            permutation groups which includes, up to permutation isomorphism\n            (i.e., up to conjugacy in the corresponding symmetric group),\n            all primitive permutation groups of degree &lt; 8192.",
+      "Acknowledgements": "\n            The conversion of the &GAP; database of primitive permutation groups to\n            a separate &GAP; package has been supported by the EPSRC Collaborative\n            Computational Project EP/M022641/1 CoDiMa (CCP in the area of Computational\n            Discrete Mathematics), <URL>https://www.codima.ac.uk/</URL>.",
+      "Copyright": "\n            &primgrp; is free software; you can redistribute it and/or modify it\n            under the terms of the GNU General Public License as published by\n            the Free Software Foundation; either version 2 of the License, or\n            (at your option) any later version. For details, see the FSF's own site\n            <URL>https://www.gnu.org/licenses/gpl.html</URL>.\n            <P/>\n\n            If you publish a result which was partially obtained with the usage of\n            &primgrp;, please cite it in the following form:\n            <P/>\n\n            A. Hulpke, J. Lansdown, C. Roney-Dougal, C. Russell.\n            <E>PrimGrp --- GAP Primitive Permutation Groups Library,\n            Version &VERSION;;</E> &RELEASEYEAR;\n            (<URL>https://gap-packages.github.io/primgrp/</URL>).\n            <P/>\n\n            For where the data itself comes from, and who computed which part\n            of it, see Section <Ref Sect=\"Overview\"/>."
+    },
     "entities": {
-      "RELEASEDATE": "28 July 2026",
-      "RELEASEYEAR": "2026",
-      "VERSION": "4.0.3"
+      "primgrp": "<Package>PrimGrp</Package>"
     }
   },
   "AvailabilityTest": null,
-  "Date": "2026-07-28",
+  "Date": "2026-12-10",
   "Dependencies": {
     "ExternalConditions": [],
-    "GAP": "4.10.0",
+    "GAP": ">= 4.16.1",
     "NeededOtherPackages": [],
     "SuggestedOtherPackages": []
   },
@@ -36,7 +39,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "47dc3ffcd55edf5b11f9b4bd53716e792760f98d6fd6617f6d7b9a3ac1637c5e",
+  "PackageInfoSHA256": "773862d1bf4b72a67144cf3064d836e32c4523dc9b2a3723ed9f04ea3d8b8620",
   "PackageInfoURL": "https://gap-packages.github.io/primgrp/PackageInfo.g",
   "PackageName": "PrimGrp",
   "PackageWWWHome": "https://gap-packages.github.io/primgrp/",
@@ -49,6 +52,7 @@
       "IsMaintainer": true,
       "LastName": "Hulpke",
       "Place": "Fort Collins, CO",
+      "PostalAddress": "Department of Mathematics\nColorado State University\nFort Collins, CO, 80523-1874, USA",
       "WWWHome": "https://www.math.colostate.edu/~hulpke/"
     },
     {
@@ -63,6 +67,18 @@
       "WWWHome": "https://olexandr-konovalov.github.io/"
     },
     {
+      "Email": "mhorn@rptu.de",
+      "FirstNames": "Max",
+      "GitHubUsername": "fingolfin",
+      "Institution": "RPTU Kaiserslautern-Landau",
+      "IsAuthor": false,
+      "IsMaintainer": true,
+      "LastName": "Horn",
+      "Place": "Kaiserslautern, Germany",
+      "PostalAddress": "Fachbereich Mathematik\nRPTU Kaiserslautern-Landau\nGottlieb-Daimler-Straße 48\n67663 Kaiserslautern\nGermany",
+      "WWWHome": "https://www.quendi.de/math"
+    },
+    {
       "Email": "jesse.lansdown@canterbury.ac.nz",
       "FirstNames": "Jesse",
       "Institution": "University of Canterbury",
@@ -70,7 +86,7 @@
       "IsMaintainer": true,
       "LastName": "Lansdown",
       "Place": "Christchurch",
-      "PostalAddress": "Jesse Lansdown\nSchool of Mathematics and Statistics\nUniversity of Canterbury\nChristchurch 8140\nNew Zealand",
+      "PostalAddress": "School of Mathematics and Statistics\nUniversity of Canterbury\nChristchurch 8140\nNew Zealand",
       "WWWHome": "https://www.jesselansdown.com"
     },
     {
@@ -101,5 +117,5 @@
   },
   "Subtitle": "GAP Primitive Permutation Groups Library",
   "TestFile": "tst/testall.g",
-  "Version": "4.0.3"
+  "Version": "5.0.0"
 }
