@@ -1,11 +1,11 @@
 {
   "AbstractHTML": "",
   "ArchiveFormats": ".tar.gz",
-  "ArchiveSHA256": "3023506e25e4f484a9532665fcdfd484729c6b97743d56b5719e0279b5bcd97f",
-  "ArchiveSize": 189891,
-  "ArchiveURL": "https://github.com/gap-packages/PackageMaker/releases/download/v1.0.2/PackageMaker-1.0.2",
+  "ArchiveSHA256": "368603370f8d7cfbcdaa975be6fa52664d3be904a7ff76abe22a4fa8a21babd3",
+  "ArchiveSize": 255875,
+  "ArchiveURL": "https://github.com/gap-packages/PackageMaker/releases/download/v1.1.1/PackageMaker-1.1.1",
   "AvailabilityTest": null,
-  "Date": "2026-07-13",
+  "Date": "2026-12-11",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">= 4.13",
@@ -35,7 +35,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "ab26783c6767d12ae7099a28bfa43786827e851dfc36bd4cfa0910ee84c93d7d",
+  "PackageInfoSHA256": "8f2f363cb26b7861864108039df280a77fde54676fad046dfd4c5748ea3e3484",
   "PackageInfoURL": "https://gap-packages.github.io/PackageMaker/PackageInfo.g",
   "PackageName": "PackageMaker",
   "PackageWWWHome": "https://gap-packages.github.io/PackageMaker",
@@ -60,5 +60,5 @@
   },
   "Subtitle": "A GAP package for creating new GAP packages",
   "TestFile": "tst/testall.g",
-  "Version": "1.0.2"
+  "Version": "1.1.1"
 }
