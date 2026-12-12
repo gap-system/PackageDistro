@@ -1,9 +1,9 @@
 {
   "AbstractHTML": "The <span class=\"pkgname\">PrimGrp</span> package provides the library   of primitive permutation groups which includes, up to permutation isomorphism   (i.e., up to conjugacy in the corresponding symmetric group), all primitive   permutation groups of degree &lt; 8192.",
   "ArchiveFormats": ".tar.gz",
-  "ArchiveSHA256": "4edca152a68a4bc975980e01e1b7a2efe332a7fd58f55d2f08261dc8a566c623",
-  "ArchiveSize": 12894689,
-  "ArchiveURL": "https://github.com/gap-packages/primgrp/releases/download/v5.0.0/primgrp-5.0.0",
+  "ArchiveSHA256": "6282136912d64980328334e4244e935fd7397890d3726ec50056db1040eeca7f",
+  "ArchiveSize": 12894510,
+  "ArchiveURL": "https://github.com/gap-packages/primgrp/releases/download/v5.0.1/primgrp-5.0.1",
   "AutoDoc": {
     "TitlePage": {
       "Abstract": "\n            <Index Key=\"PrimGrp package\">&primgrp; package</Index>\n            The &GAP; package &primgrp; provides the library of primitive\n            permutation groups which includes, up to permutation isomorphism\n            (i.e., up to conjugacy in the corresponding symmetric group),\n            all primitive permutation groups of degree &lt; 8192.",
@@ -15,7 +15,7 @@
     }
   },
   "AvailabilityTest": null,
-  "Date": "2026-12-10",
+  "Date": "2026-12-11",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">= 4.16.1",
@@ -39,7 +39,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "773862d1bf4b72a67144cf3064d836e32c4523dc9b2a3723ed9f04ea3d8b8620",
+  "PackageInfoSHA256": "db15e726fb8b321a2d90c41261ffcd8fb7c675f26d166184825e674c813efe02",
   "PackageInfoURL": "https://gap-packages.github.io/primgrp/PackageInfo.g",
   "PackageName": "PrimGrp",
   "PackageWWWHome": "https://gap-packages.github.io/primgrp/",
@@ -117,5 +117,5 @@
   },
   "Subtitle": "GAP Primitive Permutation Groups Library",
   "TestFile": "tst/testall.g",
-  "Version": "5.0.0"
+  "Version": "5.0.1"
 }
