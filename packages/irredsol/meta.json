@@ -1,12 +1,12 @@
 {
   "AbstractHTML": "The <span class=\"pkgname\">GAP</span> package <span class=\"pkgname\">IRREDSOL</span> provides a library of all irreducible soluble subgroups of <i>GL(n,q)</i>, up to conjugacy, for <i>q<sup>n</sup></i> up to 2^24-1, and a library of the primitive soluble groups of degree up to 2^24-1.",
   "ArchiveFormats": ".tar.gz",
-  "ArchiveSHA256": "16b901e6a0c648b7a1834a898a989f313cd855ca685c85c8322c4ae15e0447a1",
-  "ArchiveSize": 19187766,
-  "ArchiveURL": "https://github.com/bh11/irredsol/releases/download/IRREDSOL-1.4.6/irredsol-1.4.6",
+  "ArchiveSHA256": "a606058ae9dcf2cf169691d3b7e626234ddf19e633d203b119aea9e59d35b220",
+  "ArchiveSize": 19187180,
+  "ArchiveURL": "https://github.com/bh11/irredsol/releases/download/IRREDSOL-1.4.7/irredsol-1.4.7",
   "AvailabilityTest": null,
-  "BannerString": "----------------------------------------------------------------------\n                          IRREDSOL Version 1.4.6\n  A library of irreducible soluble linear groups over finite fields\n                and of finite primivite soluble groups\n                         by Burkhard Höfling\n----------------------------------------------------------------------\n",
-  "Date": "2026-08-09",
+  "BannerString": "----------------------------------------------------------------------\n                          IRREDSOL Version 1.4.7\n  A library of irreducible soluble linear groups over finite fields\n                and of finite primivite soluble groups\n                         by Burkhard Höfling\n----------------------------------------------------------------------\n",
+  "Date": "2026-12-12",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">=4.9",
@@ -47,7 +47,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "4f6632a02d9c4739e0bce130a3131bf4fc3cfa7f6e68e3a941dd4318da04c898",
+  "PackageInfoSHA256": "ac7f67b60ab9cb3c71464077038b39b28bb3f4b60a86d339d8a54f54a7fdf85f",
   "PackageInfoURL": "https://github.com/bh11/irredsol/releases/latest/download/PackageInfo.g",
   "PackageName": "IRREDSOL",
   "PackageWWWHome": "https://github.com/bh11/irredsol/",
@@ -71,5 +71,5 @@
     "B*.pdf",
     "T*"
   ],
-  "Version": "1.4.6"
+  "Version": "1.4.7"
 }
