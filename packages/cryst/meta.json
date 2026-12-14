@@ -1,14 +1,14 @@
 {
   "AbstractHTML": "This package, previously known as <span class=\"pkgname\">CrystGAP</span>, provides a rich set of methods for the computation with affine crystallographic groups, in particular space groups. Affine crystallographic groups are fully supported both in representations acting from the right or from the left, the latter one being preferred by crystallographers. Functions to determine representatives of all space group types of a given dimension are also provided. Where necessary, <span class=\"pkgname\">Cryst</span> can also make use of functionality provided by the package <span class=\"pkgname\">CaratInterface</span>.",
   "ArchiveFormats": ".tar.gz",
-  "ArchiveSHA256": "d563ee3bda1e8b4bdff2c5b03d8d6be9a127011490dbad298bf4d2a15d0afc0e",
-  "ArchiveSize": 398759,
-  "ArchiveURL": "https://www.math.uni-bielefeld.de/~gaehler/gap/Cryst/cryst-4.1.32",
+  "ArchiveSHA256": "41fdd64bdbddbd5ec5289d5f06b9ec1aed15c0fb66dad216e9318da36a2f3fed",
+  "ArchiveSize": 398709,
+  "ArchiveURL": "https://www.math.uni-bielefeld.de/~gaehler/gap/Cryst/cryst-4.1.33",
   "AvailabilityTest": null,
   "BinaryFiles": [
     "doc/manual.pdf"
   ],
-  "Date": "2026-08-18",
+  "Date": "2026-12-14",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">=4.12",
@@ -58,7 +58,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "853777df1f85ceb52d489f8b49e64cb9326ab642debb43f0e3126a30c18d3574",
+  "PackageInfoSHA256": "899765cdd22ca11bb43961888882097b8cb802cff3b253dd5d16da1707634353",
   "PackageInfoURL": "https://www.math.uni-bielefeld.de/~gaehler/gap/Cryst/PackageInfo.g",
   "PackageName": "Cryst",
   "PackageWWWHome": "https://www.math.uni-bielefeld.de/~gaehler/gap/packages.php",
@@ -101,5 +101,5 @@
   "Subtitle": "Computing with crystallographic groups",
   "SupportEmail": "gaehler@math.uni-bielefeld.de",
   "TestFile": "tst/testall.g",
-  "Version": "4.1.32"
+  "Version": "4.1.33"
 }
