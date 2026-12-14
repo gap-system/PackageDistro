@@ -1,15 +1,15 @@
 {
   "AbstractHTML": "This package provides a catalog of crystallographic groups of dimensions 2, 3, and 4 which covers most of the data contained in the book <em>Crystallographic groups of four-dimensional space</em> by H. Brown, R. B&uuml;low, J. Neub&uuml;ser, H. Wondratschek, and H. Zassenhaus (John Wiley, New York, 1978). Methods for the computation with these groups are provided by the package <span class=\"pkgname\">Cryst</span>, which must be installed as well.",
   "ArchiveFormats": ".tar.gz",
-  "ArchiveSHA256": "d6564259fd52522de11149569bdceed7b0a14d39aeff3ea068840fb9686377ad",
-  "ArchiveSize": 416208,
-  "ArchiveURL": "https://www.math.uni-bielefeld.de/~gaehler/gap/CrystCat/crystcat-1.1.13",
+  "ArchiveSHA256": "fd8b2b89ed9a92300f8036b249e5dbc255b3154096cfb9a2a606f46a7a2650b2",
+  "ArchiveSize": 416095,
+  "ArchiveURL": "https://www.math.uni-bielefeld.de/~gaehler/gap/CrystCat/crystcat-1.1.14",
   "AvailabilityTest": null,
   "BinaryFiles": [
     "doc/manual.pdf",
     "doc/manual.dvi"
   ],
-  "Date": "2026-08-19",
+  "Date": "2026-12-14",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">=4.12",
@@ -39,7 +39,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "b393d97cad9d979f14f4eda139171fc0b1c6c317bf3e8e0f47a346c12b269e6c",
+  "PackageInfoSHA256": "9251e29b10ae267f0f48c7de79b1323f28b60bdcaee80a3765a878ec730a40bd",
   "PackageInfoURL": "https://www.math.uni-bielefeld.de/~gaehler/gap/CrystCat/PackageInfo.g",
   "PackageName": "CrystCat",
   "PackageWWWHome": "https://www.math.uni-bielefeld.de/~gaehler/gap/packages.php",
@@ -73,5 +73,5 @@
   "Subtitle": "The crystallographic groups catalog",
   "SupportEmail": "gaehler@math.uni-bielefeld.de",
   "TestFile": "tst/testall.g",
-  "Version": "1.1.13"
+  "Version": "1.1.14"
 }
