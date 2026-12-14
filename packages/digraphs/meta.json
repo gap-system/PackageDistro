@@ -1,9 +1,9 @@
 {
   "AbstractHTML": "The <Strong>Digraphs</Strong> package is a <Strong>GAP</Strong> package containing\n          methods for graphs, digraphs, and multidigraphs.",
   "ArchiveFormats": ".tar.gz",
-  "ArchiveSHA256": "cc8b0735030f8d02c40a94bb7ecb4eb40c75380b54874ce0313f34df3964954c",
-  "ArchiveSize": 2924538,
-  "ArchiveURL": "https://github.com/digraphs/Digraphs/releases/download/v1.15.0/digraphs-1.15.0",
+  "ArchiveSHA256": "a3cb095512ed98dc79a0d5e1f092828b47692a488b09574e9206008489a17dba",
+  "ArchiveSize": 6577181,
+  "ArchiveURL": "https://github.com/digraphs/Digraphs/releases/download/v1.16.0/digraphs-1.16.0",
   "AutoDoc": {
     "TitlePage": {
       "Abstract": "The &Digraphs; package is a &GAP; package containing\n          methods for graphs, digraphs, and multidigraphs.",
@@ -13,12 +13,12 @@
   },
   "Autoload": false,
   "AvailabilityTest": null,
-  "BannerString": "-----------------------------------------------------------------------------\nLoading Digraphs 1.15.0\nby:\n     Jan De Beule (https://researchportal.vub.be/en/persons/jan-de-beule),\n     Julius Jonusas (http://julius.jonusas.work),\n     James Mitchell (https://jdbm.me),\n     Wilf A. Wilson (https://wilf.me),\n     Michael Young (https://myoung.uk/work/)\nwith contributions by:\n     Marina Anagnostopoulou-Merkouri,\n     Cora Aked,\n     Finn Buck,\n     Stuart Burrell (https://stuartburrell.github.io),\n     Graham Campbell,\n     Devansh Chopra,\n     Raiyan Chowdhury,\n     Reinis Cirpons (https://reinisc.id.lv/),\n     Ashley Clayton,\n     Tom Conti-Leslie (https://tomcontileslie.com),\n     Joseph Edwards (https://github.com/Joseph-Edwards),\n     Luna Elliott (https://research.manchester.ac.uk/en/persons/luna-elliott),\n     Jan Engelhardt (https://inai.de),\n     Fernando Flores Brito,\n     Isuru Fernando,\n     Ewan Gilligan,\n     Gillis Frankie,\n     Sebastian Gutsche,\n     Samantha Harper,\n     Max Horn (https://www.quendi.de/math),\n     Harry Jack,\n     Christopher Jefferson (https://heather.cafe/),\n     Malachi Johns,\n     Olexandr Konovalov (https://olexandr-konovalov.github.io/),\n     Hyeokjun Kwon,\n     Aidan Lau,\n     Andrea Lee,\n     Saffron McIver,\n     Seyyed Ali Mohammadiyeh,\n     Rheya Monerasinghe,\n     Michael Orlitzky (https://michael.orlitzky.com/),\n     Matthew Pancer,\n     Markus Pfeiffer (https://markusp.morphism.de/),\n     Amelia Phillips,\n     Daniel Pointon,\n     Pramoth Ragavan,\n     Lea Racine,\n     Christopher Russell,\n     Artur Schaefer,\n     Isabella Scott,\n     Kamran Sharma,\n     Finn Smith,\n     Ben Spiers,\n     Anuj Thakur,\n     Maria Tsalakou (https://mariatsalakou.github.io/),\n     Agastyaa Vishvanath,\n     Meike Weiss (https://bit.ly/4e6pUeP),\n     Murray Whyte,\n and Fabian Zickgraf.\n-----------------------------------------------------------------------------\n",
+  "BannerString": "-----------------------------------------------------------------------------\nLoading Digraphs 1.16.0\nby:\n     Jan De Beule (https://researchportal.vub.be/en/persons/jan-de-beule),\n     Julius Jonusas (http://julius.jonusas.work),\n     James Mitchell (https://jdbm.me),\n     Wilf A. Wilson (https://wilf.me),\n     Michael Young (https://myoung.uk/work/)\nwith contributions by:\n     Marina Anagnostopoulou-Merkouri,\n     Cora Aked,\n     Finn Buck,\n     Stuart Burrell (https://stuartburrell.github.io),\n     Graham Campbell,\n     Devansh Chopra,\n     Raiyan Chowdhury,\n     Reinis Cirpons (https://reinisc.id.lv/),\n     Ashley Clayton,\n     Tom Conti-Leslie (https://tomcontileslie.com),\n     Joseph Edwards (https://github.com/Joseph-Edwards),\n     Luna Elliott (https://research.manchester.ac.uk/en/persons/luna-elliott),\n     Jan Engelhardt (https://inai.de),\n     Fernando Flores Brito,\n     Isuru Fernando,\n     Borbala Forizs,\n     Ewan Gilligan,\n     Frankie Gillis,\n     Sebastian Gutsche,\n     Samantha Harper,\n     Max Horn (https://www.quendi.de/math),\n     Harry Jack,\n     Christopher Jefferson (https://heather.cafe/),\n     Malachi Johns,\n     William Kenyon,\n     Olexandr Konovalov (https://olexandr-konovalov.github.io/),\n     Hyeokjun Kwon,\n     Aidan Lau,\n     Andrea Lee,\n     Saffron McIver,\n     Seyyed Ali Mohammadiyeh,\n     Rheya Monerasinghe,\n     Michael Orlitzky (https://michael.orlitzky.com/),\n     Matthew Pancer,\n     Markus Pfeiffer (https://markusp.morphism.de/),\n     Amelia Phillips,\n     Daniel Pointon,\n     Pramoth Ragavan,\n     Lea Racine,\n     Christopher Russell,\n     Artur Schaefer,\n     Isabella Scott,\n     Kamran Sharma,\n     Finn Smith,\n     Ben Spiers,\n     Anuj Thakur,\n     Maria Tsalakou (https://mariatsalakou.github.io/),\n     Agastyaa Vishvanath,\n     Meike Weiss (https://bit.ly/4e6pUeP),\n     Murray Whyte,\n and Fabian Zickgraf.\n-----------------------------------------------------------------------------\n",
   "CHANGES_URL": "https://digraphs.github.io/Digraphs/CHANGELOG.md",
-  "Date": "2026-07-06",
+  "Date": "2026-12-14",
   "Dependencies": {
     "ExternalConditions": [],
-    "GAP": ">=4.11.0",
+    "GAP": ">=4.13.0",
     "NeededOtherPackages": [
       [
         "IO",
@@ -50,8 +50,25 @@
         "AutoDoc",
         ">=2020.08.11"
       ]
+    ],
+    "TestPackages": [
+      [
+        "GAPDoc",
+        ">=1.6.3"
+      ]
     ]
   },
+  "Extensions": [
+    {
+      "filename": "gap/nauty.g",
+      "needed": [
+        [
+          "NautyTracesInterface",
+          ">=0.2"
+        ]
+      ]
+    }
+  ],
   "IssueTrackerURL": "https://github.com/digraphs/Digraphs/issues",
   "Keywords": [],
   "License": "GPL-3.0-or-later",
@@ -68,7 +85,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "993a8b3768458fbb055f0ae5e99c56e9f81064aa47ec3bb5ed14f9fd80e059c3",
+  "PackageInfoSHA256": "22a40c2533e88afbb7bf8bf6225bb39e14acaad5519bd912de79613b8beb98d6",
   "PackageInfoURL": "https://digraphs.github.io/Digraphs/PackageInfo.g",
   "PackageName": "Digraphs",
   "PackageWWWHome": "https://digraphs.github.io/Digraphs",
@@ -260,6 +277,14 @@
       "LastName": "Fernando"
     },
     {
+      "Email": "bori.forizs@gmail.com",
+      "FirstNames": "Borbala",
+      "GithubUsername": "boriforizs",
+      "IsAuthor": true,
+      "IsMaintainer": false,
+      "LastName": "Forizs"
+    },
+    {
       "Email": "eg207@st-andrews.ac.uk",
       "FirstNames": "Ewan",
       "GithubUsername": "EwanGilligan",
@@ -269,11 +294,11 @@
     },
     {
       "Email": "fotg1@st-andrews.ac.uk",
-      "FirstNames": "Gillis",
+      "FirstNames": "Frankie",
       "GithubUsername": "frankiegillis",
       "IsAuthor": true,
       "IsMaintainer": false,
-      "LastName": "Frankie"
+      "LastName": "Gillis"
     },
     {
       "Email": "gutsche@momo.math.rwth-aachen.de",
@@ -330,6 +355,14 @@
       "IsAuthor": true,
       "IsMaintainer": false,
       "LastName": "Johns"
+    },
+    {
+      "Email": "wdk3@st-andrews.ac.uk",
+      "FirstNames": "William",
+      "GithubUsername": "William-Kenyon",
+      "IsAuthor": true,
+      "IsMaintainer": false,
+      "LastName": "Kenyon"
     },
     {
       "Email": "obk1@st-andrews.ac.uk",
@@ -563,5 +596,5 @@
   },
   "Subtitle": "Graphs, digraphs, and multidigraphs in GAP",
   "TestFile": "tst/teststandard.g",
-  "Version": "1.15.0"
+  "Version": "1.16.0"
 }
