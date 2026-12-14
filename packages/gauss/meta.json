@@ -1,9 +1,9 @@
 {
   "AbstractHTML": "The <span class=\"pkgname\">Gauss</span> package provideds extended Gauss functionality for <span class=\"pkgname\">GAP</span>",
   "ArchiveFormats": ".tar.gz .zip",
-  "ArchiveSHA256": "aa235aed6684d98dff9454c30d25c5a4d58ceae686ef9efdf062c339ef9d951a",
-  "ArchiveSize": 275370,
-  "ArchiveURL": "https://github.com/homalg-project/homalg_project/releases/download/Gauss-2026.07-01/Gauss-2026.07-01",
+  "ArchiveSHA256": "22de774cf9e64b4261a547b3ec12232ee9434097d77de1fa1a62a82b164bcac2",
+  "ArchiveSize": 273110,
+  "ArchiveURL": "https://github.com/homalg-project/homalg_project/releases/download/Gauss-2026.12-01/Gauss-2026.12-01",
   "AutoDoc": {
     "TitlePage": {
       "Abstract": "This document explains the primary uses of the &Gauss; package. Included is a documented list of the most important methods and functions needed to work with sparse matrices and the algorithms provided by the &Gauss; package. <P/>\n",
@@ -12,7 +12,7 @@
     }
   },
   "AvailabilityTest": null,
-  "Date": "2026-07-19",
+  "Date": "2026-12-14",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">= 4.13.0",
@@ -38,7 +38,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "333b191feefcacfb6c45ac0440fb0e101c432dad2e83cfef5873baf8a226ecde",
+  "PackageInfoSHA256": "8ec1fe1636d767b78b18a23fccddbc52ae6a50e6a1c06849f47d961c88014aca",
   "PackageInfoURL": "https://homalg-project.github.io/homalg_project/Gauss/PackageInfo.g",
   "PackageName": "Gauss",
   "PackageWWWHome": "https://homalg-project.github.io/pkg/Gauss",
@@ -84,5 +84,5 @@
   },
   "Subtitle": "Extended Gauss functionality for GAP",
   "TestFile": "tst/testall.g",
-  "Version": "2026.07-01"
+  "Version": "2026.12-01"
 }

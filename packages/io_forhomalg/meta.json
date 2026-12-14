@@ -1,16 +1,16 @@
 {
   "AbstractHTML": "The <span class=\"pkgname\">IO_ForHomalg</span> package launches the command-line-interface of an external computer algebra system and connects it to <span class=\"pkgname\">homalg</span> using an Input/Output stream",
   "ArchiveFormats": ".tar.gz .zip",
-  "ArchiveSHA256": "a2f9a3dc831fdfbb5ce79294383c2140af414db8d56667ec60308f711797b69c",
-  "ArchiveSize": 95918,
-  "ArchiveURL": "https://github.com/homalg-project/homalg_project/releases/download/IO_ForHomalg-2026.07-01/IO_ForHomalg-2026.07-01",
+  "ArchiveSHA256": "6ac372a590bee0a490abc894d0ba85d26649d49e22ef97b34d260a1322061c73",
+  "ArchiveSize": 95348,
+  "ArchiveURL": "https://github.com/homalg-project/homalg_project/releases/download/IO_ForHomalg-2026.12-01/IO_ForHomalg-2026.12-01",
   "AutoDoc": {
     "TitlePage": {
       "Copyright": "&copyright; 2007-2015 by Thomas Bächler, Mohamed Barakat, Max Neunhöffer, and Daniel Robertz.\n\nThis package may be distributed under the terms and conditions of the GNU Public License Version 2 or (at your option) any later version.\n"
     }
   },
   "AvailabilityTest": null,
-  "Date": "2026-07-19",
+  "Date": "2026-12-14",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">= 4.13.0",
@@ -44,7 +44,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "30b395060474490f7187b2bc39e57a3eb8aa693be254a3379711e54177b83540",
+  "PackageInfoSHA256": "4bc1099b6df23f9b546e033d0cf065a464761603bf044d730096941a7d479e76",
   "PackageInfoURL": "https://homalg-project.github.io/homalg_project/IO_ForHomalg/PackageInfo.g",
   "PackageName": "IO_ForHomalg",
   "PackageWWWHome": "https://homalg-project.github.io/pkg/IO_ForHomalg",
@@ -112,5 +112,5 @@
   },
   "Subtitle": "IO capabilities for the homalg project",
   "TestFile": "tst/testall.g",
-  "Version": "2026.07-01"
+  "Version": "2026.12-01"
 }
