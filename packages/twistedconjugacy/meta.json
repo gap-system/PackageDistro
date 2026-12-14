@@ -1,10 +1,10 @@
 {
   "AbstractHTML": "\n    The TwistedConjugacy package provides methods for solving the twisted\n    conjugacy problem (including the \"search\" and \"multiple\" variants) and for\n    computing Reidemeister classes, numbers, spectra, and zeta functions. It\n    also includes utility functions for working with (double) cosets, group\n    homomorphisms, and group derivations.\n\n    These methods are primarily designed for use with finite groups and with\n    PcpGroups (finite or infinite) provided by the Polycyclic package.\n",
   "ArchiveFormats": ".tar.gz",
-  "ArchiveSHA256": "4939011a010cc3925fe70cf33791a0cbe0181d7c560a2d251658bfc34d4815f6",
-  "ArchiveSize": 499512,
-  "ArchiveURL": "https://github.com/stertooy/TwistedConjugacy/releases/download/v3.5.0/TwistedConjugacy-3.5.0",
-  "Date": "2026-12-09",
+  "ArchiveSHA256": "1abf0ef91851e384d535660dcce4a21bc803dc5834568a9cf5fd9f4d5062bdfa",
+  "ArchiveSize": 500031,
+  "ArchiveURL": "https://github.com/stertooy/TwistedConjugacy/releases/download/v3.5.1/TwistedConjugacy-3.5.1",
+  "Date": "2026-12-14",
   "Dependencies": {
     "GAP": ">= 4.17",
     "NeededOtherPackages": [],
@@ -43,7 +43,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "34169d804f84270a3fa4e45e0897df2f801279807410c7163fc03aded25cf897",
+  "PackageInfoSHA256": "7857d48d6017dd50c3697dc6afe2af0a663dedb4ad7b3b349f532410f1f470b4",
   "PackageInfoURL": "https://stertooy.github.io/TwistedConjugacy/PackageInfo.g",
   "PackageName": "TwistedConjugacy",
   "PackageWWWHome": "https://stertooy.github.io/TwistedConjugacy",
@@ -69,5 +69,5 @@
   "Subtitle": "Computation with twisted conjugacy classes",
   "SupportEmail": "sam.tertooy@kuleuven.be",
   "TestFile": "tst/testall.g",
-  "Version": "3.5.0"
+  "Version": "3.5.1"
 }
