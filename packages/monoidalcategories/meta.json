@@ -1,11 +1,11 @@
 {
   "AbstractHTML": "",
   "ArchiveFormats": ".tar.gz .zip",
-  "ArchiveSHA256": "cd013cea3221b4eb1f998d578969847470969676a02f5021c360db0ed9a38c1b",
-  "ArchiveSize": 823040,
-  "ArchiveURL": "https://github.com/homalg-project/CAP_project/releases/download/MonoidalCategories-2026.12-01/MonoidalCategories-2026.12-01",
+  "ArchiveSHA256": "65f03c3219c41f24302e481e857c8327a01585dcfc8d4d56cd08198cd9b5de5d",
+  "ArchiveSize": 829176,
+  "ArchiveURL": "https://github.com/homalg-project/CAP_project/releases/download/MonoidalCategories-2026.12-02/MonoidalCategories-2026.12-02",
   "AvailabilityTest": null,
-  "Date": "2026-12-01",
+  "Date": "2026-12-15",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">= 4.13.0",
@@ -42,7 +42,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "5db717e87b46105b3dc126984400e031b84b4fd138732a4f0f1681f6298122c1",
+  "PackageInfoSHA256": "37b6bbab148ff19ae6987d5215ba6896a2f7b34bf4077a603fbac91df8fcd63a",
   "PackageInfoURL": "https://homalg-project.github.io/CAP_project/MonoidalCategories/PackageInfo.g",
   "PackageName": "MonoidalCategories",
   "PackageWWWHome": "https://homalg-project.github.io/pkg/MonoidalCategories",
@@ -110,5 +110,5 @@
   },
   "Subtitle": "Monoidal and monoidal (co)closed categories",
   "TestFile": "tst/testall.g",
-  "Version": "2026.12-01"
+  "Version": "2026.12-02"
 }

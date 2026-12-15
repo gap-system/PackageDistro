@@ -1,11 +1,11 @@
 {
   "AbstractHTML": "<span class=\"pkgname\">LinearAlgebraForCAP</span> provides a skeletal model of the category of finite dimensional vector spaces over a computable field.",
   "ArchiveFormats": ".tar.gz .zip",
-  "ArchiveSHA256": "9ff67cae7c27cc066d63119cc5c8cc17ed8a02e6a95052aec223183561c811ab",
-  "ArchiveSize": 278095,
-  "ArchiveURL": "https://github.com/homalg-project/CAP_project/releases/download/LinearAlgebraForCAP-2026.12-01/LinearAlgebraForCAP-2026.12-01",
+  "ArchiveSHA256": "99d37bb61ae179eb3d288e71868a50e92fe454773b7974a95de3fe30db9dc136",
+  "ArchiveSize": 278173,
+  "ArchiveURL": "https://github.com/homalg-project/CAP_project/releases/download/LinearAlgebraForCAP-2026.12-02/LinearAlgebraForCAP-2026.12-02",
   "AvailabilityTest": null,
-  "Date": "2026-12-01",
+  "Date": "2026-12-15",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">= 4.13.0",
@@ -57,7 +57,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "15e2a24a3fdfb3f98ef3e0190a8417689a784bcaf314742e7e0da8191ba752ff",
+  "PackageInfoSHA256": "430b59139a259e54b5145839cbde5973aa019d2f2bc0b6481b0a3266f1a48d43",
   "PackageInfoURL": "https://homalg-project.github.io/CAP_project/LinearAlgebraForCAP/PackageInfo.g",
   "PackageName": "LinearAlgebraForCAP",
   "PackageWWWHome": "https://homalg-project.github.io/pkg/LinearAlgebraForCAP",
@@ -103,5 +103,5 @@
   },
   "Subtitle": "Category of Matrices over a Field for CAP",
   "TestFile": "tst/testall.g",
-  "Version": "2026.12-01"
+  "Version": "2026.12-02"
 }
