@@ -1,10 +1,11 @@
 {
   "AbstractHTML": "The <span class='pkgname'>NConvex</span> package is a GAP package.   Its aim is to carry out polyhedral constructions and computations,  namely computing properties and attributes of cones, polyhedrons, polytopes and fans.",
   "ArchiveFormats": ".tar.gz .zip",
-  "ArchiveSHA256": "9ea9b78b8cc917e8f1c81c06689b31acf6adf054483ba37d6d6ef48ed92197b5",
-  "ArchiveURL": "https://github.com/homalg-project/NConvex/releases/download/v2025.12-02/NConvex-2025.12-02",
+  "ArchiveSHA256": "4be9bf6a8c6dddb39e42a1fce277a500e0116878f85c4ead3cde051239691c0b",
+  "ArchiveSize": 311244,
+  "ArchiveURL": "https://github.com/homalg-project/NConvex/releases/download/v2026.12-01/NConvex-2026.12-01",
   "AvailabilityTest": null,
-  "Date": "2025-12-24",
+  "Date": "2026-12-14",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">= 4.13.0",
@@ -59,7 +60,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "4b20c8d551781ecc76f6cb4c0848ea4a3cd77a6a93509b3c673822a5f768b9d0",
+  "PackageInfoSHA256": "eb55e0e9becd3b4126e1024899a4b784ed03243f9e7fa0c67abbe6b3d90ef05d",
   "PackageInfoURL": "https://homalg-project.github.io/NConvex/PackageInfo.g",
   "PackageName": "NConvex",
   "PackageWWWHome": "https://homalg-project.github.io/pkg/NConvex",
@@ -94,5 +95,5 @@
   },
   "Subtitle": "A Gap package to perform polyhedral computations",
   "TestFile": "tst/testall.g",
-  "Version": "2025.12-02"
+  "Version": "2026.12-01"
 }
