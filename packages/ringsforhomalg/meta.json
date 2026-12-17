@@ -1,16 +1,16 @@
 {
   "AbstractHTML": "The <span class=\"pkgname\">RingsForHomalg</span> package provides small dictionaries for  <span class=\"pkgname\">homalg</span> to speak (as much as needed of) the languages  of Singular, Macaulay2, MAGMA, Sage, and Maple",
   "ArchiveFormats": ".tar.gz .zip",
-  "ArchiveSHA256": "346c2be6cf58827b91f097a6a0f3dc148f4ea9c5b015a9f9ebd2812e39a6a404",
-  "ArchiveSize": 1141591,
-  "ArchiveURL": "https://github.com/homalg-project/homalg_project/releases/download/RingsForHomalg-2026.05-01/RingsForHomalg-2026.05-01",
+  "ArchiveSHA256": "cfd7ceb9af9e3dc549eaaabb221a1c1ffd27351d8b55f39ea681baf8f713812a",
+  "ArchiveSize": 1144178,
+  "ArchiveURL": "https://github.com/homalg-project/homalg_project/releases/download/RingsForHomalg-2026.12-01/RingsForHomalg-2026.12-01",
   "AutoDoc": {
     "TitlePage": {
       "Copyright": "&copyright; 2007-2015 by Mohamed Barakat, Simon Görtzen, Markus Kirschmer, Markus Lange-Hegermann, Oleksandr Motsak, Max Neunhöffer, Daniel Robertz, and Hans Schönemann.\n\nThis package may be distributed under the terms and conditions of the GNU Public License Version 2 or (at your option) any later version.\n"
     }
   },
   "AvailabilityTest": null,
-  "Date": "2026-05-27",
+  "Date": "2026-12-16",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">= 4.13.0",
@@ -62,7 +62,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "ed6ed512701ac19a3faa6403ef1ffbcd9193bdfce431e02d9a8395961425f933",
+  "PackageInfoSHA256": "d23f0ef4f281ea4656877e777d2279d82a23aee747010e84a9f2e54a3ee3229d",
   "PackageInfoURL": "https://homalg-project.github.io/homalg_project/RingsForHomalg/PackageInfo.g",
   "PackageName": "RingsForHomalg",
   "PackageWWWHome": "https://homalg-project.github.io/pkg/RingsForHomalg",
@@ -184,5 +184,5 @@
   },
   "Subtitle": "Dictionaries of external rings",
   "TestFile": "tst/testall.g",
-  "Version": "2026.05-01"
+  "Version": "2026.12-01"
 }
