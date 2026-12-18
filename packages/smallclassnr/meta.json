@@ -1,37 +1,72 @@
 {
   "AbstractHTML": "\n    The SmallClassNr package provides access to finite groups with small class\n    number. Currently, the package contains all finite groups of class number\n    at most 20.\n",
   "ArchiveFormats": ".tar.gz",
-  "ArchiveSHA256": "3d1488598de1024617ba767d40a21c0894c996b3dbc5a9836aafecd75a45c03d",
-  "ArchiveSize": 297862,
-  "ArchiveURL": "https://github.com/stertooy/SmallClassNr/releases/download/v1.7.3/SmallClassNr-1.7.3",
-  "Date": "2026-11-27",
+  "ArchiveSHA256": "cd1afee69031386fb18c7e3b65ed007934e148e83ae61410e34d8271d1859f86",
+  "ArchiveSize": 364367,
+  "ArchiveURL": "https://github.com/stertooy/SmallClassNr/releases/download/v1.8.0/SmallClassNr-1.8.0",
+  "Date": "2026-12-13",
   "Dependencies": {
-    "GAP": ">= 4.15",
+    "GAP": ">= 4.17",
     "NeededOtherPackages": [],
-    "SuggestedOtherPackages": [],
-    "TestPackages": [
-      [
-        "atlasrep",
-        "2.1.9"
-      ],
-      [
-        "perfgrp",
-        "1.0.0"
-      ],
-      [
-        "primgrp",
-        "3.4.4"
-      ],
-      [
-        "smallgrp",
-        "1.5.4"
-      ],
-      [
-        "transgrp",
-        "3.6.5"
-      ]
-    ]
+    "SuggestedOtherPackages": []
   },
+  "Extensions": [
+    {
+      "needed": [
+        [
+          "smallgrp",
+          "1.7.0"
+        ]
+      ],
+      "testfiles": [
+        "tst/idgroup.tst"
+      ]
+    },
+    {
+      "needed": [
+        [
+          "primgrp",
+          "5.0.1"
+        ]
+      ],
+      "testfiles": [
+        "tst/primgrp.tst"
+      ]
+    },
+    {
+      "needed": [
+        [
+          "transgrp",
+          "3.6.5"
+        ]
+      ],
+      "testfiles": [
+        "tst/transgrp.tst"
+      ]
+    },
+    {
+      "needed": [
+        [
+          "perfgrp",
+          "1.0.0"
+        ]
+      ],
+      "testfiles": [
+        "tst/perfgrp.tst"
+      ]
+    },
+    {
+      "needed": [
+        [
+          "atlasrep",
+          "2.1.12"
+        ]
+      ],
+      "testfiles": [
+        "tst/atlasname.tst"
+      ]
+    }
+  ],
   "IssueTrackerURL": "https://github.com/stertooy/SmallClassNr/issues",
   "License": "GPL-2.0-or-later",
   "PackageDoc": [
@@ -46,7 +81,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "caa075698d747e1dc82ed0468844530230fa30cfd39f8a47c9a436b03d9a36ec",
+  "PackageInfoSHA256": "7048c10bf00a65bf15c8a774edb6df8e3782519aa30424448bf20c7f2e1d9bc5",
   "PackageInfoURL": "https://stertooy.github.io/SmallClassNr/PackageInfo.g",
   "PackageName": "SmallClassNr",
   "PackageWWWHome": "https://stertooy.github.io/SmallClassNr",
@@ -72,5 +107,5 @@
   "Subtitle": "Library of finite groups with small class number",
   "SupportEmail": "sam.tertooy@kuleuven.be",
   "TestFile": "tst/testall.g",
-  "Version": "1.7.3"
+  "Version": "1.8.0"
 }
