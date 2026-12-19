@@ -1,0 +1,20 @@
+{
+  "current": "master/2026/12/19_02-23-55",
+  "last": "master/2026/12/18_23-35-59",
+  "total": 175,
+  "failure": 1,
+  "success": 171,
+  "skipped": 3,
+  "failures_changed": [],
+  "failures_current": [
+    "packagemanager"
+  ],
+  "new": 0,
+  "removed": 0,
+  "failure_changed": 0,
+  "success_changed": 0,
+  "skipped_changed": 0,
+  "failure_same": 1,
+  "success_same": 171,
+  "skipped_same": 3
+}
