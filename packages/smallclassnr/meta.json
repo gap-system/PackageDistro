@@ -1,37 +1,77 @@
 {
   "AbstractHTML": "\n    The SmallClassNr package provides access to finite groups with small class\n    number. Currently, the package contains all finite groups of class number\n    at most 20.\n",
   "ArchiveFormats": ".tar.gz",
-  "ArchiveSHA256": "3d1488598de1024617ba767d40a21c0894c996b3dbc5a9836aafecd75a45c03d",
-  "ArchiveSize": 297862,
-  "ArchiveURL": "https://github.com/stertooy/SmallClassNr/releases/download/v1.7.3/SmallClassNr-1.7.3",
-  "Date": "2026-11-27",
+  "ArchiveSHA256": "234e6a6d7572357ce1053798aa19f147a6d9601c1c4890f5be623bbdeed99c4c",
+  "ArchiveSize": 377633,
+  "ArchiveURL": "https://github.com/stertooy/SmallClassNr/releases/download/v1.8.1/SmallClassNr-1.8.1",
+  "Date": "2026-12-20",
   "Dependencies": {
-    "GAP": ">= 4.15",
+    "GAP": ">= 4.17",
     "NeededOtherPackages": [],
-    "SuggestedOtherPackages": [],
-    "TestPackages": [
-      [
-        "atlasrep",
-        "2.1.9"
-      ],
-      [
-        "perfgrp",
-        "1.0.0"
-      ],
-      [
-        "primgrp",
-        "3.4.4"
-      ],
-      [
-        "smallgrp",
-        "1.5.4"
-      ],
-      [
-        "transgrp",
-        "3.6.5"
-      ]
-    ]
+    "SuggestedOtherPackages": []
   },
+  "Extensions": [
+    {
+      "filename": "lib/empty.g",
+      "needed": [
+        [
+          "smallgrp",
+          "1.7.0"
+        ]
+      ],
+      "testfiles": [
+        "tst/idgroup.tst"
+      ]
+    },
+    {
+      "filename": "lib/empty.g",
+      "needed": [
+        [
+          "primgrp",
+          "5.0.1"
+        ]
+      ],
+      "testfiles": [
+        "tst/primgrp.tst"
+      ]
+    },
+    {
+      "filename": "lib/empty.g",
+      "needed": [
+        [
+          "transgrp",
+          "3.6.5"
+        ]
+      ],
+      "testfiles": [
+        "tst/transgrp.tst"
+      ]
+    },
+    {
+      "filename": "lib/empty.g",
+      "needed": [
+        [
+          "perfgrp",
+          "1.0.0"
+        ]
+      ],
+      "testfiles": [
+        "tst/perfgrp.tst"
+      ]
+    },
+    {
+      "filename": "lib/empty.g",
+      "needed": [
+        [
+          "atlasrep",
+          "2.1.12"
+        ]
+      ],
+      "testfiles": [
+        "tst/atlasname.tst"
+      ]
+    }
+  ],
   "IssueTrackerURL": "https://github.com/stertooy/SmallClassNr/issues",
   "License": "GPL-2.0-or-later",
   "PackageDoc": [
@@ -46,7 +86,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "caa075698d747e1dc82ed0468844530230fa30cfd39f8a47c9a436b03d9a36ec",
+  "PackageInfoSHA256": "df25d352764727078174e00e6652e7590cf536fc29bb4ec784d425b9c620eb3d",
   "PackageInfoURL": "https://stertooy.github.io/SmallClassNr/PackageInfo.g",
   "PackageName": "SmallClassNr",
   "PackageWWWHome": "https://stertooy.github.io/SmallClassNr",
@@ -72,5 +112,5 @@
   "Subtitle": "Library of finite groups with small class number",
   "SupportEmail": "sam.tertooy@kuleuven.be",
   "TestFile": "tst/testall.g",
-  "Version": "1.7.3"
+  "Version": "1.8.1"
 }
