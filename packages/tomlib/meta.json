@@ -1,8 +1,9 @@
 {
   "AbstractHTML": "The package contains the <span class=\"pkgname\">GAP</span> Library of Tables of Marks",
   "ArchiveFormats": ".tar.gz",
-  "ArchiveSHA256": "ceb474c3c8a8dc94331b05e410e926fb9aba197d4d8e163a20aaddd1a48bebda",
-  "ArchiveURL": "https://github.com/gap-packages/tomlib/releases/download/v1.2.11/tomlib-1.2.11",
+  "ArchiveSHA256": "2a6a072e65693a296ea994d9943d63ef9f405f058d31e59ccf6e348789ecaf13",
+  "ArchiveSize": 44690394,
+  "ArchiveURL": "https://github.com/gap-packages/tomlib/releases/download/v1.2.12/tomlib-1.2.12",
   "AutoDoc": {
     "TitlePage": {
       "Acknowledgements": "\n            This documentation was prepared with the <Package>GAPDoc</Package>\n            package by Frank Lübeck and Max Neunhöffer.\n            ",
@@ -10,10 +11,10 @@
     }
   },
   "AvailabilityTest": null,
-  "Date": "2024-01-12",
+  "Date": "2026-12-21",
   "Dependencies": {
     "ExternalConditions": [],
-    "GAP": ">= 4.4",
+    "GAP": ">= 4.9.1",
     "NeededOtherPackages": [
       [
         "atlasrep",
@@ -50,7 +51,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "c5a90be24c7431c7e3750c465bf989146bada24932596a8e78b8b17aa4359639",
+  "PackageInfoSHA256": "c56545287c7d0d6dc28c5f26403288eacecc33f498250d48f1c4b146d534bae9",
   "PackageInfoURL": "https://gap-packages.github.io/tomlib/PackageInfo.g",
   "PackageName": "TomLib",
   "PackageWWWHome": "https://gap-packages.github.io/tomlib",
@@ -88,5 +89,5 @@
   },
   "Subtitle": "The GAP Library of Tables of Marks",
   "TestFile": "tst/testall.g",
-  "Version": "1.2.11"
+  "Version": "1.2.12"
 }
