@@ -1,21 +1,21 @@
 {
   "AbstractHTML": "",
   "ArchiveFormats": ".tar.gz",
-  "ArchiveSHA256": "88769154ea65c60115bb11aed0c5f77e0dbcd7be2bd7a7be5d9b1548572f5baf",
-  "ArchiveSize": 499977,
-  "ArchiveURL": "https://github.com/gap-packages/liealgdb/releases/download/v2.3.1/liealgdb-2.3.1",
+  "ArchiveSHA256": "07cf07497fb97fd5490bae2a6f96f3cf317fe7993d5f5a50aec92a13f48a8864",
+  "ArchiveSize": 588272,
+  "ArchiveURL": "https://github.com/gap-packages/liealgdb/releases/download/v2.4.0/liealgdb-2.4.0",
   "AutoDoc": {
     "TitlePage": {
-      "Abstract": "\nThis package provides access to the classification of the following\nfamilies of Lie algebras:\n<List>\n<Item> non-solvable Lie algebras over finite fields up to dimension 6;\n</Item>\n<Item> nilpotent Lie algebras of dimension up to 9 over <A>GF(2)</A>, of dimension\nup to 7 over <A>GF(3)</A> or <A>GF(5)</A>;</Item>\n<Item> simple Lie algebras of dimensions between 7 and 9 over <A>GF(2)</A>;\n</Item>\n<Item> the classification of solvable Lie algebras of dimension at most 4;\n</Item>\n<Item> the classification of nilpotent Lie algebras of dimensions at most 6.\n</Item>\n</List>\n",
-      "Acknowledgements": "\nWe are grateful to Andrea Caranti, Marco Costantini, Bettina Eick,\nHelmut Strade, Michael Vaughan-Lee. Without\ntheir help, interest, and encouragement, this package would not have been\nmade. We also acknowledge the effort of the referees to improve the\nimplementation and the documentation.<P/>\nSerena Cical&#242; would like to thank the Centro de &#193;lgebra da\nUniversidade de Lisboa for their kind hospitality during July - December 2009 and May - September 2010, when the\nclassification of the 6-dimensional nilpotent Lie algebras over\nfields of characteristic 2 was made and added to the package.\n",
+      "Abstract": "\nThis package provides access to the classification of the following\nfamilies of Lie algebras:\n<List>\n<Item> non-solvable Lie algebras over finite fields up to dimension 6;\n</Item>\n<Item> nilpotent Lie algebras of dimension up to 9 over <A>GF(2)</A> and of dimension\nup to 7 over <A>GF(3)</A> or <A>GF(5)</A>;</Item>\n<Item> simple Lie algebras of dimensions between 7 and 9 over <A>GF(2)</A>;\n</Item>\n<Item> the classification of solvable Lie algebras of dimension at most 4;\n</Item>\n<Item> the classification of nilpotent Lie algebras of dimensions at most 6.\n</Item>\n</List>\n",
+      "Acknowledgements": "\nWe are grateful to Andrea Caranti, Marco Costantini, Bettina Eick,\nHelmut Strade, and Michael Vaughan-Lee. Without\ntheir help, interest, and encouragement, this package would not have been\nmade. We also acknowledge the effort of the referees to improve the\nimplementation and the documentation.<P/>\nSerena Cical&#242; would like to thank the Centro de &#193;lgebra da\nUniversidade de Lisboa for their kind hospitality during July - December 2009 and May - September 2010, when the\nclassification of the 6-dimensional nilpotent Lie algebras over\nfields of characteristic 2 was made and added to the package.\n",
       "Copyright": "\n<Index>License</Index>\n&copyright; 2006--2007 Willem de Graaf and Csaba Schneider<P/>\nThe &LieAlgDB; package is free software;\nyou can redistribute it and/or modify it under the terms of the\n<URL Text=\"GNU General Public License\">http://www.fsf.org/licenses/gpl.html</URL>\nas published by the Free Software Foundation; either version 2 of the License,\nor (at your option) any later version.\n"
     }
   },
   "AvailabilityTest": null,
-  "Date": "2026-08-08",
+  "Date": "2026-12-21",
   "Dependencies": {
     "ExternalConditions": [],
-    "GAP": ">= 4.8",
+    "GAP": ">= 4.12",
     "NeededOtherPackages": [],
     "SuggestedOtherPackages": []
   },
@@ -36,7 +36,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "deb70d52706db3830bd3ebe5fd1a85cecae2b701c655dc82d9ae301ef84538ca",
+  "PackageInfoSHA256": "25d96612167e5b58fa88154f436b39a6d5199e5655b6f7a2ab79f2fe8abcc246",
   "PackageInfoURL": "https://gap-packages.github.io/liealgdb/PackageInfo.g",
   "PackageName": "LieAlgDB",
   "PackageWWWHome": "https://gap-packages.github.io/liealgdb/",
@@ -44,7 +44,7 @@
     {
       "Email": "cicalo@science.unitn.it",
       "FirstNames": "Serena",
-      "Institution": "Universita' di Cagliari",
+      "Institution": "Università di Cagliari",
       "IsAuthor": true,
       "IsMaintainer": false,
       "LastName": "Cicalò",
@@ -54,7 +54,7 @@
     {
       "Email": "degraaf@science.unitn.it",
       "FirstNames": "Willem Adriaan",
-      "Institution": "Universita' di Trento",
+      "Institution": "Università di Trento",
       "IsAuthor": true,
       "IsMaintainer": false,
       "LastName": "de Graaf",
@@ -88,5 +88,5 @@
   },
   "Subtitle": "A database of Lie algebras",
   "TestFile": "tst/testall.g",
-  "Version": "2.3.1"
+  "Version": "2.4.0"
 }
