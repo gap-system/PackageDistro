@@ -1,11 +1,11 @@
 {
   "AbstractHTML": "The <span class='pkgname'>CddInterface</span> package provides a GAP interface to <a href='https://inf.ethz.ch/personal/fukudak/cdd_home'>cdd</a>, enabling direct access to the most of the functionality of cddlib, such as translating between H,V- representations of a polyhedron and solving linear programming problems.",
   "ArchiveFormats": ".tar.gz",
-  "ArchiveSHA256": "fd98276ee335704b7147ab7dcb418544c3c114ca1918f18f9a09a7b798582458",
-  "ArchiveSize": 341181,
-  "ArchiveURL": "https://github.com/homalg-project/CddInterface/releases/download/v2026.10.01/CddInterface-2026.10.01",
+  "ArchiveSHA256": "416855615dffd193532ac16d9d44d4f07c6241aed8c6a992ee40fc2f26534d7e",
+  "ArchiveSize": 340965,
+  "ArchiveURL": "https://github.com/homalg-project/CddInterface/releases/download/v2026.12.01/CddInterface-2026.12.01",
   "AvailabilityTest": null,
-  "Date": "2026-10-01",
+  "Date": "2026-12-01",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">= 4.13",
@@ -64,7 +64,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "aff94ab83c05fc123cd88ef8e260ccaa773c5f3abf5a07c8973c1aa08f1342e6",
+  "PackageInfoSHA256": "4d965d69bd999bf3be41ae158249213528c2d91ff522f71e41e933c5f12b7b80",
   "PackageInfoURL": "https://homalg-project.github.io/CddInterface/PackageInfo.g",
   "PackageName": "CddInterface",
   "PackageWWWHome": "https://homalg-project.github.io/CddInterface",
@@ -88,5 +88,5 @@
   },
   "Subtitle": "Gap interface to Cdd package",
   "TestFile": "tst/testall.g",
-  "Version": "2026.10.01"
+  "Version": "2026.12.01"
 }
