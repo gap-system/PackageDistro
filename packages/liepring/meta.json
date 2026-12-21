@@ -1,9 +1,9 @@
 {
   "AbstractHTML": "The <span class=\"pkgname\">LiePRing</span> package provides access to a database of nilpotent Lie rings of order p^n for p > 2 and n &lt;= 7, together with algorithms for computing with them.",
   "ArchiveFormats": ".tar.gz",
-  "ArchiveSHA256": "17660a27f0d4830ae6f0e7e4da00805a83dc95838aaeeafb3c2e1cc1f666f718",
-  "ArchiveSize": 2666971,
-  "ArchiveURL": "https://github.com/gap-packages/liepring/releases/download/v2.9.3/liepring-2.9.3",
+  "ArchiveSHA256": "0591e99390f2a6b6daf586d0fbce987314c87948d9db8821bb38816387b3277f",
+  "ArchiveSize": 2791498,
+  "ArchiveURL": "https://github.com/gap-packages/liepring/releases/download/v2.10/liepring-2.10",
   "AutoDoc": {
     "TitlePage": {
       "Abstract": [
@@ -36,11 +36,11 @@
     }
   },
   "AvailabilityTest": null,
-  "BannerString": "----------------------------------------------------------------\nLoading  LiePRing 2.9.3\nby Bettina Eick and Michael Vaughan-Lee \n----------------------------------------------------------------\n",
-  "Date": "2026-08-18",
+  "BannerString": "----------------------------------------------------------------\nLoading  LiePRing 2.10\nby Bettina Eick and Michael Vaughan-Lee \n----------------------------------------------------------------\n",
+  "Date": "2026-12-21",
   "Dependencies": {
     "ExternalConditions": [],
-    "GAP": "4.8",
+    "GAP": ">= 4.13",
     "NeededOtherPackages": [
       [
         "LieRing",
@@ -60,6 +60,17 @@
       ]
     ]
   },
+  "Extensions": [
+    {
+      "filename": "gap/oscar.gi",
+      "needed": [
+        [
+          "OscarInterface",
+          ">= 1.3.0"
+        ]
+      ]
+    }
+  ],
   "IssueTrackerURL": "https://github.com/gap-packages/liepring/issues",
   "Keywords": [
     "Lie ring",
@@ -80,7 +91,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "21b648ab98df36b9dfb881c50b9b27fa7df01a4cd1a6ce0c4c2c8fff8d13b5a2",
+  "PackageInfoSHA256": "08d29682ab270e8b1d8ad9ed5844a97e12580a6a8a75e4013a336aa34d397775",
   "PackageInfoURL": "https://gap-packages.github.io/liepring/PackageInfo.g",
   "PackageName": "LiePRing",
   "PackageWWWHome": "https://gap-packages.github.io/liepring/",
@@ -111,5 +122,5 @@
   },
   "Subtitle": "Database and algorithms for Lie p-rings",
   "TestFile": "tst/testall.g",
-  "Version": "2.9.3"
+  "Version": "2.10"
 }
