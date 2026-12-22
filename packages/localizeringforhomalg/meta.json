@@ -1,16 +1,16 @@
 {
   "AbstractHTML": "This package is part of the homalg-project and allows localization of a (computable) commutative ring at a (finitely generated) maximal ideal.",
   "ArchiveFormats": ".tar.gz .zip",
-  "ArchiveSHA256": "4d7605909201b814a5daf846c4411691c706524528b5f432d4c6a5d57a835737",
-  "ArchiveSize": 306425,
-  "ArchiveURL": "https://github.com/homalg-project/homalg_project/releases/download/LocalizeRingForHomalg-2026.12-01/LocalizeRingForHomalg-2026.12-01",
+  "ArchiveSHA256": "186fd7b8a3d11de72f5b65ab9418290f8a5a3363ede2d469f25f3f251d0d6297",
+  "ArchiveSize": 304001,
+  "ArchiveURL": "https://github.com/homalg-project/homalg_project/releases/download/LocalizeRingForHomalg-2026.12-02/LocalizeRingForHomalg-2026.12-02",
   "AutoDoc": {
     "TitlePage": {
       "Copyright": "&copyright; 2009-2015 by Mohamed Barakat and Markus Lange-Hegermann\n\nThis package may be distributed under the terms and conditions of the GNU Public License Version 2 or (at your option) any later version.\n"
     }
   },
   "AvailabilityTest": null,
-  "Date": "2026-12-14",
+  "Date": "2026-12-22",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">= 4.13.0",
@@ -63,7 +63,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "9a8f67db949bdb29a1e06c6e4e8150a78a042392e25b405179305de392174d23",
+  "PackageInfoSHA256": "6b5cea0585bd56b2053fec884940f1e324c42c123a85915f3bfa77eaa4e45428",
   "PackageInfoURL": "https://homalg-project.github.io/homalg_project/LocalizeRingForHomalg/PackageInfo.g",
   "PackageName": "LocalizeRingForHomalg",
   "PackageWWWHome": "https://homalg-project.github.io/pkg/LocalizeRingForHomalg",
@@ -109,5 +109,5 @@
   },
   "Subtitle": "A Package for Localization of Polynomial Rings",
   "TestFile": "tst/testall.g",
-  "Version": "2026.12-01"
+  "Version": "2026.12-02"
 }

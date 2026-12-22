@@ -1,11 +1,11 @@
 {
   "AbstractHTML": "This package is part of the homalg-project and manages graded rings.",
   "ArchiveFormats": ".tar.gz .zip",
-  "ArchiveSHA256": "8636994185461b3d1c5f78badc0e11589ea75e9cc323e90f7501718faaaaf91c",
-  "ArchiveSize": 255748,
-  "ArchiveURL": "https://github.com/homalg-project/homalg_project/releases/download/GradedRingForHomalg-2026.12-01/GradedRingForHomalg-2026.12-01",
+  "ArchiveSHA256": "5181dcd6de071e8d5375a0d45b5c8cc486231a49a394e16a1d0a149bac6746c2",
+  "ArchiveSize": 255789,
+  "ArchiveURL": "https://github.com/homalg-project/homalg_project/releases/download/GradedRingForHomalg-2026.12-02/GradedRingForHomalg-2026.12-02",
   "AvailabilityTest": null,
-  "Date": "2026-12-14",
+  "Date": "2026-12-22",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">= 4.13.0",
@@ -60,7 +60,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "82cd974d536463cb05b6a663163ff5f2904712ac403e9a1a833681d8761a1b2d",
+  "PackageInfoSHA256": "dd60643d30a6a6d640952a787230c42f70a5780186c898d9e6cbe451a8746a07",
   "PackageInfoURL": "https://homalg-project.github.io/homalg_project/GradedRingForHomalg/PackageInfo.g",
   "PackageName": "GradedRingForHomalg",
   "PackageWWWHome": "https://homalg-project.github.io/pkg/GradedRingForHomalg",
@@ -139,5 +139,5 @@
   },
   "Subtitle": "Endow Commutative Rings with an Abelian Grading",
   "TestFile": "tst/testall.g",
-  "Version": "2026.12-01"
+  "Version": "2026.12-02"
 }

@@ -1,16 +1,16 @@
 {
   "AbstractHTML": "This homalg based package realizes the computability of the Abelian category of finitely presented graded modules over a computable graded ring",
   "ArchiveFormats": ".tar.gz .zip",
-  "ArchiveSHA256": "ffacf17722b44fe3e46d122c2a45028810514f48c16934d922cf1d9a8828ebf8",
-  "ArchiveSize": 328553,
-  "ArchiveURL": "https://github.com/homalg-project/homalg_project/releases/download/GradedModules-2026.12-01/GradedModules-2026.12-01",
+  "ArchiveSHA256": "03945c5055fe66db0fcf4c8359f43afbebd4b4026f273c6c0e225a06858f2caf",
+  "ArchiveSize": 326641,
+  "ArchiveURL": "https://github.com/homalg-project/homalg_project/releases/download/GradedModules-2026.12-02/GradedModules-2026.12-02",
   "AutoDoc": {
     "TitlePage": {
       "Copyright": "&copyright; 2008-2015 by Mohamed Barakat, Sebastian Gutsche, and Markus Lange-Hegermann\n\nThis package may be distributed under the terms and conditions of the GNU Public License Version 2 or (at your option) any later version.\n"
     }
   },
   "AvailabilityTest": null,
-  "Date": "2026-12-14",
+  "Date": "2026-12-22",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">= 4.13.0",
@@ -67,7 +67,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "05e7dd8b4d99f864f0fed3f77ff56baeef718a980defc7bb753c62b3ff69a79c",
+  "PackageInfoSHA256": "043d31e8d49fd2ad909946cf013f004ddac3f50e3973e63779f5c1879d9ca8e4",
   "PackageInfoURL": "https://homalg-project.github.io/homalg_project/GradedModules/PackageInfo.g",
   "PackageName": "GradedModules",
   "PackageWWWHome": "https://homalg-project.github.io/pkg/GradedModules",
@@ -146,5 +146,5 @@
   },
   "Subtitle": "A homalg based package for the Abelian category of finitely presented graded modules over computable graded rings",
   "TestFile": "tst/testall.g",
-  "Version": "2026.12-01"
+  "Version": "2026.12-02"
 }

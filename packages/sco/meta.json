@@ -1,9 +1,9 @@
 {
   "AbstractHTML": "The <span class=\"pkgname\">SCO</span> package provides functionality to compute simplicial cohomology of orbifolds",
   "ArchiveFormats": ".tar.gz .zip",
-  "ArchiveSHA256": "1ccff7024f2c0035594f0675411b11a4d01eb7f66d5a4b31d80ac70bbf9513aa",
-  "ArchiveSize": 252383,
-  "ArchiveURL": "https://github.com/homalg-project/homalg_project/releases/download/SCO-2026.12-01/SCO-2026.12-01",
+  "ArchiveSHA256": "61a4a74c72478ab5554cca9dc9c1a26b10ade52f1568c3d7775c3c24cf98bb9b",
+  "ArchiveSize": 249296,
+  "ArchiveURL": "https://github.com/homalg-project/homalg_project/releases/download/SCO-2026.12-02/SCO-2026.12-02",
   "AutoDoc": {
     "TitlePage": {
       "Abstract": "\n             This document explains the primary uses of the &SCO;\n             package. Included in this manual is a documented list of\n             the most important methods and functions you will\n             need. For the theoretical basis of this package please\n             refer to my diploma thesis and the corresponding paper\n             (work in progress; <Cite Key=\"Goe\"/>).\n                    ",
@@ -12,7 +12,7 @@
     }
   },
   "AvailabilityTest": null,
-  "Date": "2026-12-16",
+  "Date": "2026-12-22",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">= 4.13.0",
@@ -50,7 +50,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "bc2e73ebcd54f4523bd6861b0b4587ce56da18adeea962fa52f1f70872c42e3d",
+  "PackageInfoSHA256": "53feccb0cffeef0cd429bccc293543e24a78f7fd90ad26086216fcef5fb338db",
   "PackageInfoURL": "https://homalg-project.github.io/homalg_project/SCO/PackageInfo.g",
   "PackageName": "SCO",
   "PackageWWWHome": "https://homalg-project.github.io/pkg/SCO",
@@ -85,5 +85,5 @@
   },
   "Subtitle": "SCO - Simplicial Cohomology of Orbifolds",
   "TestFile": "tst/testall.g",
-  "Version": "2026.12-01"
+  "Version": "2026.12-02"
 }

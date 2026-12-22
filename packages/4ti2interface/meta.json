@@ -1,11 +1,11 @@
 {
   "AbstractHTML": "The <span class=\"pkgname\">4ti2Interface</span> package provides an interface to 4ti2",
   "ArchiveFormats": ".tar.gz .zip",
-  "ArchiveSHA256": "8197665aa557d0a48d15b64b242a594f5ea9dd9c99f86b0328da5a14ef3cc341",
-  "ArchiveSize": 140662,
-  "ArchiveURL": "https://github.com/homalg-project/homalg_project/releases/download/4ti2Interface-2026.12-01/4ti2Interface-2026.12-01",
+  "ArchiveSHA256": "0845b43349ddc2fdf611809639535e196b5067dfe0f2144106bb4e2606473a01",
+  "ArchiveSize": 141945,
+  "ArchiveURL": "https://github.com/homalg-project/homalg_project/releases/download/4ti2Interface-2026.12-02/4ti2Interface-2026.12-02",
   "AvailabilityTest": null,
-  "Date": "2026-12-14",
+  "Date": "2026-12-22",
   "Dependencies": {
     "ExternalConditions": [
       [
@@ -43,7 +43,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "dfc6988bbdb2849c6e857a2d6d8013c952e69f22660a0d600ee31fad7d2be5e1",
+  "PackageInfoSHA256": "297b73711f51303a19e82dfa4a111df52af80ce99a6c5956e6cd2755efddeb9d",
   "PackageInfoURL": "https://homalg-project.github.io/homalg_project/4ti2Interface/PackageInfo.g",
   "PackageName": "4ti2Interface",
   "PackageWWWHome": "https://homalg-project.github.io/pkg/4ti2Interface",
@@ -67,5 +67,5 @@
   },
   "Subtitle": "A link to 4ti2",
   "TestFile": "tst/testall.g",
-  "Version": "2026.12-01"
+  "Version": "2026.12-02"
 }
