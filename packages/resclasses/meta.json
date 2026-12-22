@@ -1,9 +1,9 @@
 {
-  "AbstractHTML": "This package permits to compute with set-theoretic unions of residue classes of&nbsp;Z and a few other rings. In particular it provides methods for computing unions, intersections and differences of these sets.",
+  "AbstractHTML": "This package permits one to compute with set-theoretic unions of residue classes of&nbsp;Z and a few other rings. In particular it provides methods for computing unions, intersections and differences of these sets.",
   "ArchiveFormats": ".tar.gz",
-  "ArchiveSHA256": "2b4bcfad67367285af91d0843581cbbc9cee44b43c6fd43e12288cf048535417",
-  "ArchiveSize": 339089,
-  "ArchiveURL": "https://github.com/gap-packages/resclasses/releases/download/v4.8.0/resclasses-4.8.0",
+  "ArchiveSHA256": "6080184bb398b508347c8576461a988e4f817bf4549f8f8b0963426c99df65a2",
+  "ArchiveSize": 446827,
+  "ArchiveURL": "https://github.com/gap-packages/resclasses/releases/download/v4.8.1/resclasses-4.8.1",
   "AutoDoc": {
     "TitlePage": {
       "Abstract": "<#Include SYSTEM \"abstract.xml\">",
@@ -11,8 +11,8 @@
     }
   },
   "AvailabilityTest": null,
-  "BannerString": "\nLoading ResClasses 4.8.0 (Computations with Residue Classes)\nby Stefan Kohl, sk239@st-andrews.ac.uk\n\n",
-  "Date": "2026-10-12",
+  "BannerString": "\nLoading ResClasses 4.8.1 (Computations with Residue Classes)\nby Stefan Kohl, sk239@st-andrews.ac.uk\n\n",
+  "Date": "2026-12-22",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">=4.11.1",
@@ -56,7 +56,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "49c2af4d3f970bcb82db8edaeada14efb3cb7b77a5f84bc2ad4fc0a90a9606dc",
+  "PackageInfoSHA256": "83319b2dab8aa32a4ec964183085649e5d698d608cfbc54b01d87d96fa3acb54",
   "PackageInfoURL": "https://gap-packages.github.io/resclasses/PackageInfo.g",
   "PackageName": "ResClasses",
   "PackageWWWHome": "https://gap-packages.github.io/resclasses/",
@@ -77,5 +77,5 @@
   },
   "Subtitle": "Set-Theoretic Computations with Residue Classes",
   "TestFile": "tst/testall.g",
-  "Version": "4.8.0"
+  "Version": "4.8.1"
 }
