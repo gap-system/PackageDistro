@@ -1,16 +1,16 @@
 {
   "AbstractHTML": "The <span class=\"pkgname\">ExamplesForHomalg</span> package provides example scripts for the <span class=\"pkgname\">homalg</span> package that can be used with several computer algebra systems",
   "ArchiveFormats": ".tar.gz .zip",
-  "ArchiveSHA256": "70ae1113fd84e0a1fd7594b1d70a4474130f1db6cc1fc4cf9330d1378b8a6448",
-  "ArchiveSize": 226438,
-  "ArchiveURL": "https://github.com/homalg-project/homalg_project/releases/download/ExamplesForHomalg-2026.12-01/ExamplesForHomalg-2026.12-01",
+  "ArchiveSHA256": "50d537b48dc30e734d9b108b41bba3cc04e84bd506c9f0c6fa13d3393e7e1e68",
+  "ArchiveSize": 225707,
+  "ArchiveURL": "https://github.com/homalg-project/homalg_project/releases/download/ExamplesForHomalg-2026.12-02/ExamplesForHomalg-2026.12-02",
   "AutoDoc": {
     "TitlePage": {
       "Copyright": "&copyright; 2008-2015 by Mohamed Barakat, Simon Goertzen, Markus Lange-Hegermann\n\nThis package may be distributed under the terms and conditions of the GNU Public License Version 2 or (at your option) any later version.\n"
     }
   },
   "AvailabilityTest": null,
-  "Date": "2026-12-14",
+  "Date": "2026-12-22",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">= 4.13.0",
@@ -60,7 +60,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "d659a184c29d0d1b9a1704a6903b2d4159f40472dff9bc69cdfe998c5dfcf27c",
+  "PackageInfoSHA256": "727e987b2eb4533fb80a8dedac6d602cfb0dcef4359f724988dc7a019ed929f8",
   "PackageInfoURL": "https://homalg-project.github.io/homalg_project/ExamplesForHomalg/PackageInfo.g",
   "PackageName": "ExamplesForHomalg",
   "PackageWWWHome": "https://homalg-project.github.io/pkg/ExamplesForHomalg",
@@ -106,5 +106,5 @@
   },
   "Subtitle": "Examples for the GAP Package homalg",
   "TestFile": "tst/testall.g",
-  "Version": "2026.12-01"
+  "Version": "2026.12-02"
 }

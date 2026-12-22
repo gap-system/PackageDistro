@@ -1,11 +1,11 @@
 {
   "AbstractHTML": "The <span class=\"pkgname\">ToolsForHomalg</span> package provides GAP extensions for the homalg project",
   "ArchiveFormats": ".tar.gz .zip",
-  "ArchiveSHA256": "3161708f59c71e67ef84850220c54f414799662dffc3d9648488e4e91db6625b",
-  "ArchiveSize": 338827,
-  "ArchiveURL": "https://github.com/homalg-project/homalg_project/releases/download/ToolsForHomalg-2026.12-01/ToolsForHomalg-2026.12-01",
+  "ArchiveSHA256": "dd7d3a85b658066e19f55906e63e445c0c8f495346cbcab800af4748516063c6",
+  "ArchiveSize": 335471,
+  "ArchiveURL": "https://github.com/homalg-project/homalg_project/releases/download/ToolsForHomalg-2026.12-02/ToolsForHomalg-2026.12-02",
   "AvailabilityTest": null,
-  "Date": "2026-12-16",
+  "Date": "2026-12-22",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">= 4.13.0",
@@ -27,7 +27,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "4cc3cc4c62b07c28269f5f45d24b610edbcf5a5487f71f816a75fff2274f3dbb",
+  "PackageInfoSHA256": "322a8fc954cdf5c95d25a065479bb0b6d002f7527d09a91bd621d0ed2ecc5cd8",
   "PackageInfoURL": "https://homalg-project.github.io/homalg_project/ToolsForHomalg/PackageInfo.g",
   "PackageName": "ToolsForHomalg",
   "PackageWWWHome": "https://homalg-project.github.io/pkg/ToolsForHomalg",
@@ -73,5 +73,5 @@
   },
   "Subtitle": "Special methods and knowledge propagation tools",
   "TestFile": "tst/testall.g",
-  "Version": "2026.12-01"
+  "Version": "2026.12-02"
 }

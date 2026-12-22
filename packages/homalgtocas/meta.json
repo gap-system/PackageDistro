@@ -1,9 +1,9 @@
 {
   "AbstractHTML": "The <span class=\"pkgname\">HomalgToCAS</span> package provides the first layer of abstraction  needed for <span class=\"pkgname\">homalg</span> to access external computer algebra systems",
   "ArchiveFormats": ".tar.gz .zip",
-  "ArchiveSHA256": "c9a788e6f83e14edee5efc333409667a6055aa29e4f99398e53dfe07ec65c2cb",
-  "ArchiveSize": 235044,
-  "ArchiveURL": "https://github.com/homalg-project/homalg_project/releases/download/HomalgToCAS-2026.12-01/HomalgToCAS-2026.12-01",
+  "ArchiveSHA256": "bd36e98e31e1f9678ee723d76d9c1e7df636da32b8c7fdaf29d9b372fa004ff2",
+  "ArchiveSize": 235934,
+  "ArchiveURL": "https://github.com/homalg-project/homalg_project/releases/download/HomalgToCAS-2026.12-02/HomalgToCAS-2026.12-02",
   "AutoDoc": {
     "TitlePage": {
       "Acknowledgements": "\n             We are very much indebted to Max Neunhöffer who provided the first\n             piece of code around which the package &IO_ForHomalg; was built. The\n             package &HomalgToCAS; provides a further abstraction layer preparing\n             the communication.\n                    ",
@@ -11,7 +11,7 @@
     }
   },
   "AvailabilityTest": null,
-  "Date": "2026-12-14",
+  "Date": "2026-12-22",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">= 4.13.0",
@@ -55,7 +55,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "cdcdda5be42294960446b4eaf2e6cc5e586c54eef786003fd656518cb7fc9921",
+  "PackageInfoSHA256": "df53b3872fb29b9302afe092e08d77c08cda9e7ea0d7222a3de5060f66ea9d0d",
   "PackageInfoURL": "https://homalg-project.github.io/homalg_project/HomalgToCAS/PackageInfo.g",
   "PackageName": "HomalgToCAS",
   "PackageWWWHome": "https://homalg-project.github.io/pkg/HomalgToCAS",
@@ -145,5 +145,5 @@
   },
   "Subtitle": "A window to the outer world",
   "TestFile": "tst/testall.g",
-  "Version": "2026.12-01"
+  "Version": "2026.12-02"
 }
