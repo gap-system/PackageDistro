@@ -1,11 +1,11 @@
 {
   "AbstractHTML": "<span class=\"pkgname\">CAP</span> (Categories, Algorithms, Programming) is a package for category theory.\nIt facilitates the implementation of specific instances of categories\nand provides a language for writing generic categorical algorithms.",
   "ArchiveFormats": ".tar.gz .zip",
-  "ArchiveSHA256": "8c98da8fb78b37d4e50098575f2c99e4592a426b30606b6b03c7962117032a06",
-  "ArchiveSize": 1644055,
-  "ArchiveURL": "https://github.com/homalg-project/CAP_project/releases/download/CAP-2026.12-22/CAP-2026.12-22",
+  "ArchiveSHA256": "e4cebae09c0518afe83f0164cb6b277af089e1749966ddbba6824044e7789d69",
+  "ArchiveSize": 1648490,
+  "ArchiveURL": "https://github.com/homalg-project/CAP_project/releases/download/CAP-2026.12-24/CAP-2026.12-24",
   "AvailabilityTest": null,
-  "Date": "2026-12-15",
+  "Date": "2026-12-23",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">= 4.13.0",
@@ -60,7 +60,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "1fa835f56f7cb2d0d0007a09b1746cc4714f39f87f568237c6c67633eafded15",
+  "PackageInfoSHA256": "bc6880f99f65ffd19842d4cb60fb7613a21a145f79d62429577987c5f4b19950",
   "PackageInfoURL": "https://homalg-project.github.io/CAP_project/CAP/PackageInfo.g",
   "PackageName": "CAP",
   "PackageWWWHome": "https://homalg-project.github.io/pkg/CAP",
@@ -117,5 +117,5 @@
   },
   "Subtitle": "Categories, Algorithms, Programming",
   "TestFile": "tst/testall.g",
-  "Version": "2026.12-22"
+  "Version": "2026.12-24"
 }
