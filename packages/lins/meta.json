@@ -1,15 +1,26 @@
 {
   "AbstractHTML": "",
   "ArchiveFormats": ".tar.gz",
-  "ArchiveSHA256": "bc3c2c82a50a7e091389a065cdeecc343096b266a72c2fe779e5f4e1491f35f3",
-  "ArchiveURL": "https://github.com/gap-packages/LINS/releases/download/v0.9/LINS-0.9",
+  "ArchiveSHA256": "b61d56792ed08f5e8d2e72dc4dc1089ba582a2562558d34ae5d91f3d2ed63cc9",
+  "ArchiveSize": 352220,
+  "ArchiveURL": "https://github.com/gap-packages/LINS/releases/download/v0.9.1/LINS-0.9.1",
   "AvailabilityTest": null,
-  "Date": "2024-03-15",
+  "Date": "2026-12-23",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">= 4.12",
     "NeededOtherPackages": [],
-    "SuggestedOtherPackages": []
+    "SuggestedOtherPackages": [],
+    "TestPackages": [
+      [
+        "cohomolo",
+        "1.6"
+      ],
+      [
+        "grape",
+        "4.9"
+      ]
+    ]
   },
   "IssueTrackerURL": "https://github.com/gap-packages/LINS/issues",
   "Keywords": [
@@ -29,7 +40,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "c7655985f2b1286429b756add10f0c5c4ae8bc0292a2a8a289a3db462a3a0e3c",
+  "PackageInfoSHA256": "410ac53390ad20e999ae124bbfc269fccb590cce6bcccbfb239c22a49119b55b",
   "PackageInfoURL": "https://gap-packages.github.io/LINS/PackageInfo.g",
   "PackageName": "LINS",
   "PackageWWWHome": "https://gap-packages.github.io/LINS/",
@@ -38,8 +49,15 @@
       "Email": "friedrich.rober@rwth-aachen.de",
       "FirstNames": "Friedrich",
       "IsAuthor": true,
-      "IsMaintainer": true,
+      "IsMaintainer": false,
       "LastName": "Rober"
+    },
+    {
+      "Email": "support@gap-system.org",
+      "FirstNames": "The",
+      "IsAuthor": false,
+      "IsMaintainer": true,
+      "LastName": "GAP Team"
     }
   ],
   "README_URL": "https://gap-packages.github.io/LINS/README.md",
@@ -49,5 +67,5 @@
   },
   "Subtitle": "provides an algorithm for computing the normal subgroups of a finitely presented group up to some given index bound.",
   "TestFile": "tst/testall.g",
-  "Version": "0.9"
+  "Version": "0.9.1"
 }
