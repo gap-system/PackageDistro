@@ -1,9 +1,9 @@
 {
   "AbstractHTML": "",
   "ArchiveFormats": ".tar.gz",
-  "ArchiveSHA256": "07cf07497fb97fd5490bae2a6f96f3cf317fe7993d5f5a50aec92a13f48a8864",
-  "ArchiveSize": 588272,
-  "ArchiveURL": "https://github.com/gap-packages/liealgdb/releases/download/v2.4.0/liealgdb-2.4.0",
+  "ArchiveSHA256": "43e63170cca89f73af1b26f5bd59915169a88aaec075711d128f01f8e499af66",
+  "ArchiveSize": 588057,
+  "ArchiveURL": "https://github.com/gap-packages/liealgdb/releases/download/v2.4.1/liealgdb-2.4.1",
   "AutoDoc": {
     "TitlePage": {
       "Abstract": "\nThis package provides access to the classification of the following\nfamilies of Lie algebras:\n<List>\n<Item> non-solvable Lie algebras over finite fields up to dimension 6;\n</Item>\n<Item> nilpotent Lie algebras of dimension up to 9 over <A>GF(2)</A> and of dimension\nup to 7 over <A>GF(3)</A> or <A>GF(5)</A>;</Item>\n<Item> simple Lie algebras of dimensions between 7 and 9 over <A>GF(2)</A>;\n</Item>\n<Item> the classification of solvable Lie algebras of dimension at most 4;\n</Item>\n<Item> the classification of nilpotent Lie algebras of dimensions at most 6.\n</Item>\n</List>\n",
@@ -12,7 +12,7 @@
     }
   },
   "AvailabilityTest": null,
-  "Date": "2026-12-21",
+  "Date": "2026-12-24",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">= 4.12",
@@ -36,7 +36,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "25d96612167e5b58fa88154f436b39a6d5199e5655b6f7a2ab79f2fe8abcc246",
+  "PackageInfoSHA256": "b2f46bd643c882d597f30a732a15024a7ce658818707efcc65a95b1f6626486b",
   "PackageInfoURL": "https://gap-packages.github.io/liealgdb/PackageInfo.g",
   "PackageName": "LieAlgDB",
   "PackageWWWHome": "https://gap-packages.github.io/liealgdb/",
@@ -60,7 +60,7 @@
       "LastName": "de Graaf",
       "Place": "Trento",
       "PostalAddress": "Dipartimento di Matematica\nVia Sommarive 14\nItaly",
-      "WWWHome": "http://www.science.unitn.it/~degraaf"
+      "WWWHome": "https://degraaf.maths.unitn.it/"
     },
     {
       "Email": "csaba@mat.ufmg.br",
@@ -71,7 +71,7 @@
       "LastName": "Schneider",
       "Place": "Belo Horizonte",
       "PostalAddress": "Departamento de Matemática\nInstituto de Ciências Exatas\nUniversidade Federal de Minas Gerais (UFMG)\nBelo Horizonte, Brasil",
-      "WWWHome": "http://www.mat.ufmg.br/~csaba/"
+      "WWWHome": "https://schcs.github.io/WP/"
     },
     {
       "Email": "support@gap-system.org",
@@ -88,5 +88,5 @@
   },
   "Subtitle": "A database of Lie algebras",
   "TestFile": "tst/testall.g",
-  "Version": "2.4.0"
+  "Version": "2.4.1"
 }
