@@ -1,32 +1,24 @@
 {
-  "AbstractHTML": "The <span class=\"pkgname\">float</span> package allows                     GAP to manipulate floating-point numbers with arbitrary                     precision. It is based on MPFR, MPFI, MPC, CXSC, FPLLL",
+  "AbstractHTML": "The <span class=\"pkgname\">float</span> package allows                     GAP to manipulate floating-point numbers with arbitrary                     precision. It is based on MPFR, MPFI, MPC, C-XSC and fplll.",
   "ArchiveFormats": ".tar.gz",
-  "ArchiveSHA256": "9eeecb3de00528f9852250a47eb60cd4b1ca0745b124e66d9b5e4728cf31eafc",
-  "ArchiveSize": 608472,
-  "ArchiveURL": "https://github.com/gap-packages/float/releases/download/v1.0.10/float-1.0.10",
+  "ArchiveSHA256": "653463a1f897d5c79cf1fd774e65baecc6f17584e6bc592304654d9f30368859",
+  "ArchiveSize": 761040,
+  "ArchiveURL": "https://github.com/gap-packages/float/releases/download/v1.0.11/float-1.0.11",
   "AutoDoc": {
-    "MainPage": false,
-    "TitlePage": false,
     "entities": {
-      "Date": "27/05/2026",
-      "Version": "1.0.10"
+      "Version": "1.0.11"
     }
   },
   "AvailabilityTest": null,
   "BannerFunction": null,
-  "BannerString": "float 1.0.10 with modules [?] ...\n",
-  "Date": "2026-05-27",
+  "BannerString": "float 1.0.11 with modules [?] ...\n",
+  "Date": "2026-12-23",
   "Dependencies": {
     "ExternalConditions": [
       "GAP compiled with GMP support"
     ],
     "GAP": ">=4.12.0",
-    "NeededOtherPackages": [
-      [
-        "GAPDoc",
-        ">=1.0"
-      ]
-    ],
+    "NeededOtherPackages": [],
     "NeededSystemPackages": {
       "Homebrew": [
         [
@@ -70,7 +62,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "1390121747a0341287842d44182f7d043e91f6342ffc7f28a573aa6cace6dc66",
+  "PackageInfoSHA256": "1639d231950681c34207236961b754cdbe080a922e31951cca9c483d89fd89c6",
   "PackageInfoURL": "https://gap-packages.github.io/float/PackageInfo.g",
   "PackageName": "float",
   "PackageWWWHome": "https://gap-packages.github.io/float/",
@@ -78,13 +70,20 @@
     {
       "Email": "laurent.bartholdi@gmail.com",
       "FirstNames": "Laurent",
-      "Institution": "Universität des Saarlandes",
+      "Institution": "CNRS, Université Claude Bernard Lyon 1",
       "IsAuthor": true,
       "IsMaintainer": true,
       "LastName": "Bartholdi",
-      "Place": "Saarbrücken",
-      "PostalAddress": "FR Mathematik\nD-68041 Saarbrücken\nGermany",
-      "WWWHome": "https://www.math.uni-sb.de/ag/bartholdi/"
+      "Place": "Villeurbanne",
+      "PostalAddress": "Institut Camille Jordan\nBâtiment Braconnier\n21 avenue Claude Bernard\n69100 Villeurbanne\nFrance",
+      "WWWHome": "https://bartholdi.pages.math.cnrs.fr/"
+    },
+    {
+      "Email": "support@gap-system.org",
+      "FirstNames": "The",
+      "IsAuthor": false,
+      "IsMaintainer": true,
+      "LastName": "GAP Team"
     }
   ],
   "README_URL": "https://gap-packages.github.io/float/README.md",
@@ -92,7 +91,7 @@
     "Type": "git",
     "URL": "https://github.com/gap-packages/float"
   },
-  "Subtitle": "Integration of mpfr, mpfi, mpc, fplll and cxsc in GAP",
+  "Subtitle": "Integration of MPFR, MPFI, MPC, fplll and C-XSC in GAP",
   "TestFile": "tst/testall.g",
-  "Version": "1.0.10"
+  "Version": "1.0.11"
 }
