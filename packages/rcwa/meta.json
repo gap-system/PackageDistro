@@ -1,9 +1,9 @@
 {
   "AbstractHTML": "This package provides implementations of algorithms and methods for computation in certain infinite permutation groups.",
   "ArchiveFormats": ".tar.gz",
-  "ArchiveSHA256": "f4f386d36ceb0cdac6044dce5c2a090c0164945f6c175d0491545090f5fb1a0d",
-  "ArchiveSize": 13599676,
-  "ArchiveURL": "https://github.com/gap-packages/rcwa/releases/download/v4.11.0/rcwa-4.11.0",
+  "ArchiveSHA256": "2b11293a384c266167cee636152e0fe97ba0f2b2ef00a5d96a11be3b7596542d",
+  "ArchiveSize": 13623908,
+  "ArchiveURL": "https://github.com/gap-packages/rcwa/releases/download/v4.12.0/rcwa-4.12.0",
   "AutoDoc": {
     "TitlePage": {
       "Abstract": "<#Include SYSTEM \"abstract.xml\">",
@@ -12,8 +12,8 @@
     }
   },
   "AvailabilityTest": null,
-  "BannerString": "\nLoading RCWA 4.11.0 ([R]esidue-[C]lass-[W]ise [A]ffine groups)\n  by Stefan Kohl, sk239@st-andrews.ac.uk.\nSee ?RCWA:About for information about the package.\n\n",
-  "Date": "2026-12-22",
+  "BannerString": "\nLoading RCWA 4.12.0 ([R]esidue-[C]lass-[W]ise [A]ffine groups)\n  by Stefan Kohl, https://stefan-kohl.github.io/.\nSee ?RCWA:About for information about the package.\n\n",
+  "Date": "2026-12-26",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">=4.12.0",
@@ -68,7 +68,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "fcdd314b5dc14e3814b6888fe7239e3b1cb5963ccf891607909b669a3ede6525",
+  "PackageInfoSHA256": "f32e4cb9db000faf3425997b0c15dff1af5fb22812080d2d2883a56106c157f1",
   "PackageInfoURL": "https://gap-packages.github.io/rcwa/PackageInfo.g",
   "PackageName": "RCWA",
   "PackageWWWHome": "https://gap-packages.github.io/rcwa/",
@@ -89,5 +89,5 @@
   },
   "Subtitle": "Residue-Class-Wise Affine Groups",
   "TestFile": "tst/testall.g",
-  "Version": "4.11.0"
+  "Version": "4.12.0"
 }
