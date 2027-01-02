@@ -1,9 +1,9 @@
 {
   "AbstractHTML": "The <span class=\"pkgname\">GaussForHomalg</span> package provides Gauss functionality for <span class=\"pkgname\">homalg</span> using the package <span class=\"pkgname\">Gauss</span>",
   "ArchiveFormats": ".tar.gz .zip",
-  "ArchiveSHA256": "a916e6541961740b3e8b151c0cd6d0cca045653371a7ae7189bf04dbe1b7b6c9",
-  "ArchiveSize": 229683,
-  "ArchiveURL": "https://github.com/homalg-project/homalg_project/releases/download/GaussForHomalg-2026.12-02/GaussForHomalg-2026.12-02",
+  "ArchiveSHA256": "02c80387013b4dd15ad89fc41c5343a2363fcb2be8844c95e857a4fcc4096d32",
+  "ArchiveSize": 230144,
+  "ArchiveURL": "https://github.com/homalg-project/homalg_project/releases/download/GaussForHomalg-2027.01-01/GaussForHomalg-2027.01-01",
   "AutoDoc": {
     "TitlePage": {
       "Abstract": "This document explains the primary uses of the &GaussForHomalg; package. Included in this manual is a documented list of the most important methods and functions you will need.<P/>\n",
@@ -12,7 +12,7 @@
     }
   },
   "AvailabilityTest": null,
-  "Date": "2026-12-22",
+  "Date": "2027-01-02",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">= 4.13.0",
@@ -27,7 +27,7 @@
       ],
       [
         "MatricesForHomalg",
-        ">= 2026.04-01"
+        ">= 2026.12-03"
       ]
     ],
     "SuggestedOtherPackages": []
@@ -51,7 +51,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "d68d440a14e8145673207854ad2b3a862a52aca2b64d22ae2a18e39de10fd317",
+  "PackageInfoSHA256": "df8eacf30984c78adfbbb9c1fb7892a75c983e5ab5c8b7c259b638a47e5ab10b",
   "PackageInfoURL": "https://homalg-project.github.io/homalg_project/GaussForHomalg/PackageInfo.g",
   "PackageName": "GaussForHomalg",
   "PackageWWWHome": "https://homalg-project.github.io/pkg/GaussForHomalg",
@@ -86,5 +86,5 @@
   },
   "Subtitle": "Gauss functionality for the homalg project",
   "TestFile": "tst/testall.g",
-  "Version": "2026.12-02"
+  "Version": "2027.01-01"
 }

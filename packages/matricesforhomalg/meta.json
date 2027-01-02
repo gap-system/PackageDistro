@@ -1,10 +1,11 @@
 {
   "AbstractHTML": "The <span class=\"pkgname\">MatricesForHomalg</span> package provides lazy evaluated matrices with clever operations for the homalg project",
   "ArchiveFormats": ".tar.gz .zip",
-  "ArchiveSHA256": "8ede2a108990f7861de1097df8ffd41162dec00d18a4d01f5421abd462e7de5d",
-  "ArchiveURL": "https://github.com/homalg-project/homalg_project/releases/download/MatricesForHomalg-2026.04-01/MatricesForHomalg-2026.04-01",
+  "ArchiveSHA256": "54d77ae15ef316f856fc7978142175c18350bb00cc80c135556038c8e635e18f",
+  "ArchiveSize": 778046,
+  "ArchiveURL": "https://github.com/homalg-project/homalg_project/releases/download/MatricesForHomalg-2027.01-01/MatricesForHomalg-2027.01-01",
   "AvailabilityTest": null,
-  "Date": "2026-04-10",
+  "Date": "2027-01-02",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">= 4.13.0",
@@ -12,10 +13,6 @@
       [
         "ToolsForHomalg",
         ">= 2026.04-01"
-      ],
-      [
-        "GAPDoc",
-        ">= 1.0"
       ]
     ],
     "SuggestedOtherPackages": []
@@ -43,7 +40,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "54492a4cfb78801ebc905a1f29b734a709cec78d08f5661c4b4dea2ddf076633",
+  "PackageInfoSHA256": "e05fe363dfdce6648bbb193777897be3976dc62e944277aaf0b1c8cd8d054c69",
   "PackageInfoURL": "https://homalg-project.github.io/homalg_project/MatricesForHomalg/PackageInfo.g",
   "PackageName": "MatricesForHomalg",
   "PackageWWWHome": "https://homalg-project.github.io/pkg/MatricesForHomalg",
@@ -100,5 +97,5 @@
   },
   "Subtitle": "Matrices for the homalg project",
   "TestFile": "tst/testall.g",
-  "Version": "2026.04-01"
+  "Version": "2027.01-01"
 }

@@ -1,8 +1,9 @@
 {
   "AbstractHTML": "The <span class=\"pkgname\">Modules</span> package provides ring independent homological algebra functionality for the abelian category of finitely presented modules over computable rings",
   "ArchiveFormats": ".tar.gz .zip",
-  "ArchiveSHA256": "0499a1b1eb98db2b994997de303af0077b29399026c208ed3425bd750d747a10",
-  "ArchiveURL": "https://github.com/homalg-project/homalg_project/releases/download/Modules-2026.04-01/Modules-2026.04-01",
+  "ArchiveSHA256": "7d4d7e12d1f2c0f3fd271658c22d17ed1067f938ff1ab1ceb037d510421b4b35",
+  "ArchiveSize": 579840,
+  "ArchiveURL": "https://github.com/homalg-project/homalg_project/releases/download/Modules-2027.01-01/Modules-2027.01-01",
   "AutoDoc": {
     "TitlePage": {
       "Acknowledgements": "We are very much indebted to Alban Quadrat.",
@@ -10,7 +11,7 @@
     }
   },
   "AvailabilityTest": null,
-  "Date": "2026-04-10",
+  "Date": "2027-01-02",
   "Dependencies": {
     "ExternalConditions": [],
     "GAP": ">= 4.13.0",
@@ -30,10 +31,6 @@
       [
         "GaussForHomalg",
         ">= 2026.04-01"
-      ],
-      [
-        "GAPDoc",
-        ">= 1.0"
       ]
     ],
     "SuggestedOtherPackages": []
@@ -59,7 +56,7 @@
       "SixFile": "doc/manual.six"
     }
   ],
-  "PackageInfoSHA256": "cf846697baeb73b0f5b67219728d0dcda48935073728ba7d9a60ef686e9594d3",
+  "PackageInfoSHA256": "be6c6b342a1ab1a815f9549dc9d6deaae677f43e2ae66cb0dcc7d3a14ea607d0",
   "PackageInfoURL": "https://homalg-project.github.io/homalg_project/Modules/PackageInfo.g",
   "PackageName": "Modules",
   "PackageWWWHome": "https://homalg-project.github.io/pkg/Modules",
@@ -137,5 +134,5 @@
   },
   "Subtitle": "A homalg based package for the Abelian category of finitely presented modules over computable rings",
   "TestFile": "tst/testall.g",
-  "Version": "2026.04-01"
+  "Version": "2027.01-01"
 }
